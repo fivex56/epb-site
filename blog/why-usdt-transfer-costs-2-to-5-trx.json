@@ -1,0 +1,213 @@
+{
+  "about": "Why one USDT transfer costs 2 to 5 TRX (en), 05.12.2026",
+  "chain_checked_utc": "2026-12-05T09:21:13+00:00",
+  "nodes_used": {
+    "https://api.trongrid.io": 123
+  },
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "energy_per_staked_trx": 9.74,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285
+  },
+  "sample": {
+    "head_block": 88595998,
+    "blocks": [
+      88595368,
+      88595967
+    ],
+    "blocks_read": 600,
+    "span_utc": [
+      "2026-12-05T08:49:39+00:00",
+      "2026-12-05T09:19:36+00:00"
+    ],
+    "energy_delegations": 38783,
+    "matched_with_trx_payment": 9301,
+    "note_matched": "TRX payment from the receiver 0-180 s before the delivery, 5-150 sun per energy, >= 0.3 TRX",
+    "paid_65k": {
+      "n": 6373,
+      "p10": 1.5,
+      "p25": 2.0,
+      "median": 3.22,
+      "p75": 4.75,
+      "p90": 5.72,
+      "min": 0.34,
+      "max": 9.12
+    },
+    "paid_65k_bands": {
+      "under_2": {
+        "n": 1337,
+        "pct": 21.0
+      },
+      "2_3": {
+        "n": 1332,
+        "pct": 20.9
+      },
+      "3_4": {
+        "n": 602,
+        "pct": 9.4
+      },
+      "4_5": {
+        "n": 1702,
+        "pct": 26.7
+      },
+      "5_plus": {
+        "n": 1400,
+        "pct": 22.0
+      },
+      "2_to_5_incl": {
+        "n": 3653,
+        "pct": 57.3
+      }
+    },
+    "paid_130k": {
+      "n": 2493,
+      "p10": 1.0,
+      "p25": 1.6,
+      "median": 4.0,
+      "p75": 9.38,
+      "p90": 10.44,
+      "min": 0.8,
+      "max": 19.34
+    },
+    "paid_130k_bands": {
+      "under_2": {
+        "n": 654,
+        "pct": 26.2
+      },
+      "2_3": {
+        "n": 325,
+        "pct": 13.0
+      },
+      "3_4": {
+        "n": 183,
+        "pct": 7.3
+      },
+      "4_5": {
+        "n": 213,
+        "pct": 8.5
+      },
+      "5_plus": {
+        "n": 1118,
+        "pct": 44.8
+      },
+      "2_to_5_incl": {
+        "n": 753,
+        "pct": 30.2
+      }
+    },
+    "sun_per_energy_65k": {
+      "n": 6373,
+      "p10": 23.02,
+      "p25": 30.77,
+      "median": 49.98,
+      "p75": 73.69,
+      "p90": 88.67,
+      "min": 5.31,
+      "max": 139.6
+    },
+    "all_matched_energy_median": 65008
+  },
+  "board_scan": {
+    "generated_at": "2026-12-05T09:16:07.082533+00:00",
+    "platforms": 22,
+    "65k_15m_price": {
+      "quotes": 5,
+      "min_trx": 2.27,
+      "median_trx": 2.5,
+      "p75_trx": 2.61
+    },
+    "65k_1h_price": {
+      "quotes": 19,
+      "min_trx": 1.17,
+      "median_trx": 2.6,
+      "p75_trx": 3.0
+    },
+    "65k_1d_price": {
+      "quotes": 15,
+      "min_trx": 1.87,
+      "median_trx": 3.92,
+      "p75_trx": 5.62
+    },
+    "130k_15m_price": {
+      "quotes": 5,
+      "min_trx": 4.55,
+      "median_trx": 5.0,
+      "p75_trx": 5.22
+    },
+    "130k_1h_price": {
+      "quotes": 19,
+      "min_trx": 2.34,
+      "median_trx": 5.2,
+      "p75_trx": 6.0
+    },
+    "130k_1d_price": {
+      "quotes": 15,
+      "min_trx": 3.77,
+      "median_trx": 7.84,
+      "p75_trx": 11.24
+    },
+    "cheapest5_65k_1h": [
+      {
+        "name": "CatFee",
+        "id": "catfee",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.17,
+        "130k_1h_trx": 2.34,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "NETTS",
+        "id": "netts",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.36,
+        "130k_1h_trx": 2.75,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "tronfor.me",
+        "id": "tronfor",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.67,
+        "130k_1h_trx": 2.86,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "TR Energy",
+        "id": "tr_energy",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.27,
+        "130k_1h_trx": 4.56,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "iTRX",
+        "id": "itrx",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.27,
+        "130k_1h_trx": 4.58,
+        "has_referral": true,
+        "estimated": false
+      }
+    ],
+    "65k_1h_quotes_2_to_5": 16,
+    "65k_1h_quotes_under_2": 3,
+    "65k_1h_quotes_over_5": 0
+  },
+  "sources": [
+    "TronGrid / publicnode: getchainparameters, getaccountresource, getnowblock, getblockbylimitnext",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "sample_minutes_at_3s_blocks": 30,
+    "paid_65k_median_as_pct_of_burn": 50,
+    "cheapest_65k_1h_sun_per_energy": 18.0,
+    "burn_64285_divided_by_cheapest_65k_1h": 5.5,
+    "board_65k_1d_median_minus_1h_median_trx": 1.32,
+    "sun_per_energy_p90_over_p10": 3.9
+  }
+}
