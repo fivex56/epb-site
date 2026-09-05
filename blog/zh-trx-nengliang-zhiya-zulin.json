@@ -1,0 +1,128 @@
+{
+  "about": "TRX 能量 兑换 / 质押: 自己质押还是租赁 (zh), 24.12.2026",
+  "chain_checked_utc": "2026-12-24T09:20:36+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "getFreeNetLimit_bytes": 600,
+    "getTransactionFee_sun_per_byte": 1000,
+    "getUnfreezeDelayDays": 14,
+    "getTotalEnergyLimit": 180000000000,
+    "TotalEnergyLimit_from_account_resource": 180000000000,
+    "TotalEnergyWeight_staked_trx": 18486033103,
+    "energy_per_staked_trx_per_day": 9.74,
+    "energy_per_staked_trx_per_day_note": "TotalEnergyLimit / TotalEnergyWeight; used energy recovers over 24 h",
+    "staked_trx_for_64285_per_day": 6602,
+    "staked_trx_for_130285_per_day": 13380
+  },
+  "chain_21_12": {
+    "checked_utc": "2026-12-21T09:22:17+00:00",
+    "TotalEnergyWeight_staked_trx": 18583900089,
+    "energy_per_staked_trx_per_day": 9.69,
+    "staked_trx_for_64285_per_day": 6637
+  },
+  "trx_usdt_binance_spot": 0.286,
+  "burn_64285_trx": 6.4285,
+  "burn_130285_trx": 13.0285,
+  "stake_vs_rent": {
+    "1": {
+      "transfers_per_day": 1,
+      "staked_trx_needed": 6602,
+      "staked_usd_at_spot": 1888,
+      "burn_per_year_trx": 2346.4,
+      "rent_1h_cheapest_per_year_trx": 521.9,
+      "rent_1h_median_per_year_trx": 949.0,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.4
+    },
+    "5": {
+      "transfers_per_day": 5,
+      "staked_trx_needed": 33010,
+      "staked_usd_at_spot": 9441,
+      "burn_per_year_trx": 11732.0,
+      "rent_1h_cheapest_per_year_trx": 2609.7,
+      "rent_1h_median_per_year_trx": 4745.0,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.4
+    },
+    "10": {
+      "transfers_per_day": 10,
+      "staked_trx_needed": 66021,
+      "staked_usd_at_spot": 18882,
+      "burn_per_year_trx": 23464.0,
+      "rent_1h_cheapest_per_year_trx": 5219.5,
+      "rent_1h_median_per_year_trx": 9490.0,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.4
+    }
+  },
+  "board_scan": {
+    "generated_at": "2026-12-24T09:15:41.689467+00:00",
+    "platforms": 22,
+    "with_referral_link": 11,
+    "note": "live quotes only: estimated and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 1.43,
+      "median_trx": 2.6,
+      "max_trx": 4.745
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.6,
+      "median_trx": 4.54,
+      "max_trx": 13.65,
+      "cheapest_per_day_trx": 2.6,
+      "median_per_day_trx": 4.538
+    },
+    "65k_3d_price": {
+      "quotes": 9,
+      "cheapest_trx": 5.85,
+      "median_trx": 8.79,
+      "max_trx": 29.25,
+      "cheapest_per_day_trx": 1.95,
+      "median_per_day_trx": 2.931
+    },
+    "65k_10d_price": {
+      "quotes": 4,
+      "cheapest_trx": 19.5,
+      "median_trx": 28.3,
+      "max_trx": 42.25,
+      "cheapest_per_day_trx": 1.95,
+      "median_per_day_trx": 2.83
+    },
+    "130k_1h_price": {
+      "quotes": 15,
+      "cheapest_trx": 2.88,
+      "median_trx": 5.0,
+      "max_trx": 9.563
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 5.2,
+      "median_trx": 9.09,
+      "max_trx": 27.3,
+      "cheapest_per_day_trx": 5.2,
+      "median_per_day_trx": 9.094
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getaccountresource",
+    "Binance spot ticker TRXUSDT",
+    "https://energypriceboard.com/result.json",
+    "21.12 values: data of blog/tron-energy-staking-vs-renting.json"
+  ],
+  "computed": {
+    "energy_per_1_trx": {
+      "burn": 10000,
+      "rent_1h_cheapest": 45455,
+      "rent_1h_median": 25000,
+      "stake_per_day": 9.74,
+      "stake_per_year": 3554
+    },
+    "energy_per_1_trx_note": "burn: 1 TRX / energy fee; rent: 65,000-energy 1-hour package / price (one-off); stake: per day while staked, TRX stays yours",
+    "burn_64285_divided_by_cheapest_65k_1h": 4.5,
+    "staked_change_since_21_12_trx": -97866986,
+    "all_65k_1h_quotes_below_burn": true,
+    "multi_day_per_day_note": "package price / days"
+  }
+}

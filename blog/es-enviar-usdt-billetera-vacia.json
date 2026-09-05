@@ -1,0 +1,140 @@
+{
+  "about": "Enviar USDT a una billetera vacía: 130.285 de energía, 28.12.2026",
+  "chain_checked_utc": "2026-12-28T09:21:21+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100
+  },
+  "trx_usdt_binance_spot": 0.2848,
+  "burn_130285": {
+    "trx": 13.0285,
+    "usd": 3.7105
+  },
+  "burn_64285": {
+    "trx": 6.4285,
+    "usd": 1.8308
+  },
+  "usdt_sample": {
+    "blocks": [
+      89258175,
+      89258115,
+      89258055,
+      89257995,
+      89257935,
+      89257875,
+      89257815,
+      89257755,
+      89257695,
+      89257635,
+      89257575,
+      89257515,
+      89257455,
+      89257395,
+      89257335,
+      89257275,
+      89257215,
+      89257155,
+      89257095,
+      89257035
+    ],
+    "block_step": 60,
+    "plain_successful_transfers": 1718,
+    "energy_used_counts": {
+      "64285": 1292,
+      "130285": 421,
+      "65123": 3,
+      "89325": 2
+    },
+    "share_130285_pct": 24.5
+  },
+  "transfers_130285": {
+    "count": 421,
+    "amount_median_usdt": 300.0,
+    "amount_buckets_usdt": {
+      "lt_10": 33,
+      "10_100": 94,
+      "100_1000": 173,
+      "ge_1000": 121
+    },
+    "full_burn_over_1pct_of_amount": 222,
+    "full_burn_over_10pct_of_amount": 68,
+    "burned_all_count": 69,
+    "burned_all_amount_median_usdt": 500.0,
+    "paid_without_burn": 331,
+    "unique_senders": 294,
+    "senders_with_3plus_in_sample": 15,
+    "transfers_from_those_senders": 126
+  },
+  "transfers_64285_amount_median_usdt": 548.06,
+  "recipients_130285_balance_now": {
+    "checked_utc": "2026-12-28T09:26:19+00:00",
+    "unique": 421,
+    "usdt_gt_0": 219,
+    "usdt_0": 202,
+    "note": "balanceOf on the USDT contract minutes after the sample; > 0 means the next transfer to that address costs 64 285"
+  },
+  "exchanges_withdraw_fee": {
+    "kucoin": {
+      "source": "https://api.kucoin.com/api/v3/currencies/USDT",
+      "usdt_trc20_withdraw_fee_usdt": 1.99
+    },
+    "htx": {
+      "source": "https://api.huobi.pro/v2/reference/currencies?currency=usdt",
+      "usdt_trc20_withdraw_fee_usdt": 1.2
+    }
+  },
+  "board_scan": {
+    "generated_at": "2026-12-28T09:15:41.109955+00:00",
+    "platforms": 22,
+    "platforms_with_referral": 11,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 1.43,
+      "cheapest_has_referral": true,
+      "median_trx": 2.6
+    },
+    "130k_1h_price": {
+      "quotes": 15,
+      "cheapest_trx": 2.88,
+      "cheapest_has_referral": true,
+      "median_trx": 5.0
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 5.04,
+      "cheapest_has_referral": false,
+      "median_trx": 9.09
+    }
+  },
+  "board_7d": {
+    "130k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.49,
+      "cheapest_max_trx": 4.45
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum (receipt, Transfer log), triggerconstantcontract balanceOf",
+    "https://api.binance.com/api/v3/ticker/price?symbol=TRXUSDT",
+    "KuCoin and HTX public currency APIs",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "sample_span_minutes_at_3s_blocks": 57,
+    "share_full_burn_over_1pct_of_amount": 52.7,
+    "share_full_burn_over_10pct_of_amount": 16.2,
+    "amount_usdt_where_full_burn_is_1pct": 371.05,
+    "amount_usdt_where_full_burn_is_10pct": 37.11,
+    "share_paid_without_burn_pct": 78.6,
+    "share_burned_all_pct": 16.4,
+    "recipients_zero_again_pct": 48.0,
+    "transfers_from_senders_3plus_pct": 29.9,
+    "rent_130k_1h_cheapest_usd": 0.8202,
+    "rent_130k_1h_median_usd": 1.424,
+    "burn_trx_if_65000_rented_for_130285": 6.5285,
+    "total_trx_cheapest_65k_1h_plus_burn_rest": 7.9585,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285
+  }
+}

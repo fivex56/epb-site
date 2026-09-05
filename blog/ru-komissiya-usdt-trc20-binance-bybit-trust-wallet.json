@@ -1,0 +1,102 @@
+{
+  "about": "Комиссия USDT TRC20 на Binance, Bybit, Trust Wallet (ru), 01.12.2026",
+  "checked_utc": "2026-12-01T09:22:06+00:00",
+  "binance": {
+    "source": "https://www.binance.com/bapi/capital/v1/public/capital/getNetworkCoinAll (data of binance.com/en/fee/cryptoFee)",
+    "usdt_trc20_withdraw_fee_usdt": 2.0,
+    "usdt_trc20_withdraw_min_usdt": 5.0,
+    "withdraw_enabled": true,
+    "other_networks_fee_usdt": {
+      "BSC": 0.01,
+      "NEAR": 0.2,
+      "AVAXC": 0.04,
+      "APT": 0.1,
+      "ARBITRUM": 0.3,
+      "STATEMINT": 0.1,
+      "CELO": 0.05,
+      "ETH": 0.6,
+      "KAIA": 0.02,
+      "OPTIMISM": 0.04,
+      "PLASMA": 0.012,
+      "MATIC": 0.03,
+      "SCROLL": 0.1,
+      "SOL": 0.7,
+      "TON": 0.3,
+      "TRX": 2.0,
+      "OPBNB": 0.015
+    }
+  },
+  "kucoin": {
+    "source": "https://api.kucoin.com/api/v3/currencies/USDT",
+    "chain": "TRC20",
+    "usdt_trc20_withdraw_fee_usdt": 1.99,
+    "withdraw_min_usdt": 4.0,
+    "withdraw_enabled": true
+  },
+  "htx": {
+    "source": "https://api.huobi.pro/v2/reference/currencies?currency=usdt",
+    "chain": "trc20usdt",
+    "fee_type": "fixed",
+    "usdt_trc20_withdraw_fee_usdt": 1.2,
+    "withdraw_min_usdt": 1.0,
+    "withdraw_enabled": true
+  },
+  "trx_usdt_binance_spot": 0.2912,
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285,
+    "burn_usd_64285": 1.87,
+    "burn_usd_130285": 3.79
+  },
+  "board": {
+    "generated_at": "2026-12-01T09:16:14.486360+00:00",
+    "65k_1h_price": {
+      "n": 19,
+      "min_trx": 1.17,
+      "median_trx": 2.6,
+      "min_usd": 0.34,
+      "median_usd": 0.76
+    },
+    "130k_1h_price": {
+      "n": 17,
+      "min_trx": 2.34,
+      "median_trx": 5.0,
+      "min_usd": 0.68,
+      "median_usd": 1.46
+    }
+  },
+  "compare": {
+    "binance_fee_in_trx": 6.87,
+    "binance_fee_vs_burn64285_usd": 0.13,
+    "binance_fee_vs_rent65k_min_ratio": 5.9
+  },
+  "bybit": {
+    "checked_utc": "2026-12-01T09:40:00+00:00",
+    "result": "not read: bybit.com/en/help-center/article/Deposit-Withdrawal-Fees and /en/announcement-info/fee-rate/ load the numbers only in a browser; Bybit public API v5 asks for an API key; no number published here",
+    "desc_short": "Bybit показывает свою плату в окне вывода",
+    "og_short": "Bybit — в окне вывода",
+    "intro": "Плату Bybit 1 декабря мы снять не смогли (почему — ниже), её видно в окне вывода.",
+    "fee_cell": "не снята",
+    "min_cell": "не снят",
+    "table_note": "Bybit: страница комиссий отдаёт цифры только в браузере, публичный API требует ключ, поэтому строка пустая — проверьте плату в окне вывода. KuCoin и HTX добавлены для сравнения.",
+    "short": "Bybit — смотрите плату в окне вывода, мы её не сняли."
+  },
+  "trust_wallet": {
+    "source": "https://trustwallet.com/blog/company/smarter-tron-transfers (published 2025-10-31, updated 2026-08-19 per the page; read 2026-12-01)",
+    "claims_quoted": [
+      "Trust Wallet is integrating Tronify, a TRON energy provider",
+      "automatically renting energy and bandwidth behind the scenes whenever it's more cost-efficient than using standard network fees",
+      "Auto-select the best payment asset (TRX or USDT) for energy rental",
+      "Show the total cost upfront before confirmation and again in your transaction receipt",
+      "Save up to 40% on TRON transfers",
+      "Even if Tronify isn't active, your transaction still succeeds"
+    ],
+    "tronify_on_board": true,
+    "tronify_board_has_referral": true,
+    "not_checked": "the price Trust Wallet pays Tronify or shows the user; whether Trust Wallet adds its own margin",
+    "intro": "фиксированной платы биржи там нет, вы платите за энергию для перевода — сжигаете TRX, используете энергию, которая уже есть на адресе, или арендуете её.",
+    "body": "Trust Wallet — кошелёк, где ключи у вас, поэтому перевод отправляете вы сами и сами платите за энергию. В октябре 2025 года Trust Wallet сообщил об интеграции Tronify, поставщика энергии TRON (страница обновлена в августе 2026): если аренда выходит дешевле обычной платы сети, кошелёк сам арендует энергию и пропускную способность, сам выбирает, платить за неё в TRX или USDT, и показывает итоговую стоимость до подтверждения и в квитанции. Trust Wallet пишет, что так перевод дешевле до 40%, и что если Tronify неактивен, перевод всё равно пройдёт. Эти заявления мы не проверяли, и по какой цене кошелёк получает энергию, нам неизвестно. Поэтому смотрите сумму на экране подтверждения и сравнивайте её с ценами ниже.</p> <p>Раскрытие: Tronify есть на нашей доске, и ссылка доски на Tronify — партнёрская.",
+    "short": "платите не бирже, а за энергию — сжиганием TRX или арендой; по словам Trust Wallet, он сам арендует энергию через Tronify, когда это дешевле, и показывает итог до подтверждения."
+  }
+}

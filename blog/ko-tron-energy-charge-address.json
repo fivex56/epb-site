@@ -1,0 +1,151 @@
+{
+  "about": "트론 에너지 충전: 주소로 받는 법 (ko), 29.11.2026",
+  "chain_checked_utc": "2026-11-29T09:21:10+00:00",
+  "nodes_used": {
+    "https://api.trongrid.io": 43
+  },
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "energy_per_staked_trx": 9.68,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285
+  },
+  "sample": {
+    "head_block": 88423246,
+    "blocks": [
+      88423016,
+      88423215
+    ],
+    "blocks_read": 200,
+    "span_utc": [
+      "2026-11-29T09:09:36+00:00",
+      "2026-11-29T09:19:33+00:00"
+    ],
+    "energy_delegations": 10761,
+    "energy_undelegations": 10391,
+    "delegations_le_200k": 9801,
+    "delegations_ge_64285": 10629,
+    "locked_delegations": 415,
+    "locked_share_pct": 3.9,
+    "locked_period_blocks_counts": {
+      "200": 332,
+      "864000": 23,
+      "100": 16,
+      "1200": 14,
+      "300": 9,
+      "4": 6,
+      "28800": 6,
+      "20": 2
+    },
+    "matched_with_payment": 2510,
+    "matched_share_pct": 23.3,
+    "note_matched": "only TRX payments from the receiver 0-180 s before the delegation (USDT matches dropped: ambiguous)",
+    "matched_energy_median": 65008,
+    "matched_paid_to_delegating_address_pct": 0.1,
+    "lag_s_median": 3.0,
+    "lag_s_p90": 6.0,
+    "lag_le_6s_pct": 92.9,
+    "undelegations_matched_in_window": 6200,
+    "undelegate_after_s_median": 27.0
+  },
+  "board_scan": {
+    "generated_at": "2026-11-29T09:16:01.798251+00:00",
+    "platforms": 22,
+    "65k_1h_price": {
+      "quotes": 19,
+      "min_trx": 1.17,
+      "median_trx": 2.6
+    },
+    "130k_1h_price": {
+      "quotes": 19,
+      "min_trx": 2.34,
+      "median_trx": 5.2
+    },
+    "deal_models": {
+      "shop": {
+        "label": "fixed price",
+        "platforms": 15,
+        "quotes_65k_1h": 14,
+        "min_65k_1h_trx": 1.17,
+        "median_65k_1h_trx": 2.62
+      },
+      "protocol": {
+        "label": "rent plus refundable deposit",
+        "platforms": 2,
+        "quotes_65k_1h": 1,
+        "min_65k_1h_trx": 1.98,
+        "median_65k_1h_trx": 1.98
+      },
+      "orderbook": {
+        "label": "you name the price",
+        "platforms": 5,
+        "quotes_65k_1h": 4,
+        "min_65k_1h_trx": 2.4,
+        "median_65k_1h_trx": 3.49
+      }
+    },
+    "cheapest5_65k_1h": [
+      {
+        "name": "CatFee",
+        "id": "catfee",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.17,
+        "130k_1h_trx": 2.34,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "NETTS",
+        "id": "netts",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.36,
+        "130k_1h_trx": 2.75,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "tronfor.me",
+        "id": "tronfor",
+        "deal_model": "shop",
+        "65k_1h_trx": 1.67,
+        "130k_1h_trx": 2.86,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "JustLend DAO — Energy Rental",
+        "id": "justlend_dao",
+        "deal_model": "protocol",
+        "65k_1h_trx": 1.98,
+        "130k_1h_trx": 3.96,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "TR Energy",
+        "id": "tr_energy",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.27,
+        "130k_1h_trx": 4.56,
+        "has_referral": true,
+        "estimated": false
+      }
+    ]
+  },
+  "sources": [
+    "TronGrid / publicnode: getchainparameters, getaccountresource, getnowblock, getblockbylimitnext",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "sample_span_minutes_at_3s_blocks": 10,
+    "most_common_lock_period_blocks": 200,
+    "most_common_lock_period_minutes": 10,
+    "unlocked_share_pct": 96.1,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "burn_64285_divided_by_cheapest_65k_1h": 5.5,
+    "referral_rows_in_table": [
+      "NETTS",
+      "TR Energy"
+    ]
+  }
+}

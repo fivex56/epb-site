@@ -1,0 +1,157 @@
+{
+  "about": "How to check rented TRON energy arrived (en), 30.12.2026",
+  "chain_checked_utc": "2026-12-30T09:21:30+00:00",
+  "nodes_used": {
+    "https://api.trongrid.io": 304
+  },
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "energy_per_staked_trx": 9.72,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285
+  },
+  "sample": {
+    "head_block": 89315782,
+    "blocks": [
+      89314252,
+      89315751
+    ],
+    "blocks_read": 1500,
+    "span_utc": [
+      "2026-12-30T08:04:57+00:00",
+      "2026-12-30T09:19:54+00:00"
+    ],
+    "cohort_blocks": [
+      89314252,
+      89314451
+    ],
+    "cohort_span_utc": [
+      "2026-12-30T08:04:57+00:00",
+      "2026-12-30T08:14:54+00:00"
+    ],
+    "watched_after_cohort_min": 65.0,
+    "cohort_energy_delegations": 25033,
+    "cohort_locked": 527,
+    "cohort_locked_pct": 2.1,
+    "cohort_taken_back": {
+      "le_1min": {
+        "n": 4603,
+        "pct": 18.4
+      },
+      "1_10min": {
+        "n": 2952,
+        "pct": 11.8
+      },
+      "10_55min": {
+        "n": 2852,
+        "pct": 11.4
+      },
+      "gt_55min": {
+        "n": 764,
+        "pct": 3.1
+      },
+      "not_back_within_window": {
+        "n": 13862,
+        "pct": 55.4
+      }
+    },
+    "matched_with_trx_payment": 2539,
+    "matched_share_pct": 10.1,
+    "note_matched": "TRX payment from the receiver 0-180 s before the delivery, 5-150 sun per energy, >= 0.3 TRX",
+    "matched_energy_median": 64995,
+    "matched_size": {
+      "lt_64285": {
+        "n": 29,
+        "pct": 1.1
+      },
+      "64285_130284": {
+        "n": 1813,
+        "pct": 71.4
+      },
+      "ge_130285": {
+        "n": 697,
+        "pct": 27.5
+      }
+    },
+    "matched_paid_to_delegating_address_pct": 0.2,
+    "lag_s_median": 6.0,
+    "lag_s_p90": 9.0,
+    "lag_s_max": 180.0,
+    "lag_le_3s_pct": 40.7,
+    "lag_le_6s_pct": 78.2,
+    "lag_le_60s_pct": 98.3,
+    "matched_locked": 426,
+    "matched_locked_pct": 16.8,
+    "matched_lock_period_blocks_top": {
+      "200": 414,
+      "1200": 12
+    },
+    "matched_taken_back": {
+      "le_1min": {
+        "n": 1375,
+        "pct": 54.2
+      },
+      "1_10min": {
+        "n": 362,
+        "pct": 14.3
+      },
+      "10_55min": {
+        "n": 597,
+        "pct": 23.5
+      },
+      "gt_55min": {
+        "n": 197,
+        "pct": 7.8
+      },
+      "not_back_within_window": {
+        "n": 8,
+        "pct": 0.3
+      }
+    },
+    "matched_usdt_sent_after": 2518,
+    "matched_usdt_sent_after_pct": 99.2,
+    "matched_usdt_sent_after_median_s": 18.0,
+    "matched_usdt_sent_within_60s_pct": 83.2,
+    "taken_back_n": 2531,
+    "taken_back_usdt_before_pct": 98.9
+  },
+  "getdelegatedresourcev2_sample": {
+    "fields": [
+      "expire_time_for_energy",
+      "from",
+      "frozen_balance_for_energy",
+      "to"
+    ],
+    "delegated_trx": 26800.0,
+    "energy_now": 260408,
+    "expire_in_min": 36.6
+  },
+  "board_scan": {
+    "generated_at": "2026-12-30T09:15:40.068737+00:00",
+    "platforms": 22,
+    "65k_1h_price": {
+      "quotes": 17,
+      "min_trx": 1.43,
+      "median_trx": 2.6
+    },
+    "130k_1h_price": {
+      "quotes": 17,
+      "min_trx": 2.88,
+      "median_trx": 5.2
+    }
+  },
+  "sources": [
+    "TronGrid / publicnode: getchainparameters, getaccountresource, getnowblock, getblockbylimitnext, getdelegatedresourcev2",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "lock_period_main_minutes": 10.0,
+    "lock_periods_minutes": {
+      "200": 10.0,
+      "1200": 60.0
+    },
+    "matched_taken_back_after_1min_within_window_pct": 45.6,
+    "block_time_s": 3,
+    "trx_for_65000_energy_rounded": 6700.0
+  }
+}

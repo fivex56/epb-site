@@ -1,0 +1,133 @@
+{
+  "about": "Enviar USDT para carteira vazia: 130.285 de energia, 27.12.2026",
+  "chain_checked_utc": "2026-12-27T09:21:16+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100
+  },
+  "usdt_sample": {
+    "blocks": [
+      89229381,
+      89229321,
+      89229261,
+      89229201,
+      89229141,
+      89229081,
+      89229021,
+      89228961,
+      89228901,
+      89228841,
+      89228781,
+      89228721,
+      89228661,
+      89228601,
+      89228541,
+      89228481,
+      89228421,
+      89228361,
+      89228301,
+      89228241
+    ],
+    "block_step": 60,
+    "plain_successful_transfers": 1521,
+    "energy_used_counts": {
+      "64285": 1233,
+      "130285": 284,
+      "65123": 3,
+      "89325": 1
+    },
+    "share_64285_pct": 81.1,
+    "share_130285_pct": 18.7,
+    "how_paid_130285": {
+      "partial": 11,
+      "paid_0_burn": 229,
+      "burned_all": 44
+    }
+  },
+  "recipients_130285": {
+    "transfers": 284,
+    "unique_addresses": 284,
+    "account_not_found": 23,
+    "with_create_time": 261,
+    "age_buckets": {
+      "lt_1d": 60,
+      "1_30d": 33,
+      "30_365d": 100,
+      "ge_365d": 68
+    },
+    "age_median_days": 115.0,
+    "note": "age = now minus TRON account create_time (getaccount); the account can be older than its USDT history"
+  },
+  "burn_trx": {
+    "64285_energy": 6.4285,
+    "130285_energy": 13.0285
+  },
+  "board_scan": {
+    "generated_at": "2026-12-27T09:15:41.752537+00:00",
+    "platforms": 22,
+    "platforms_with_referral": 11,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 1.36,
+      "cheapest_has_referral": true,
+      "median_trx": 2.6
+    },
+    "130k_1h_price": {
+      "quotes": 15,
+      "cheapest_trx": 2.75,
+      "cheapest_has_referral": true,
+      "median_trx": 5.0
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.48,
+      "cheapest_has_referral": false,
+      "median_trx": 4.54
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 4.96,
+      "cheapest_has_referral": false,
+      "median_trx": 9.09
+    },
+    "ratio_130k_to_65k_1h_same_platform": {
+      "platforms": 15,
+      "median": 2.0,
+      "min": 1.743,
+      "max": 2.077
+    }
+  },
+  "board_7d": {
+    "65k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 1.5,
+      "cheapest_min_trx": 1.04,
+      "cheapest_max_trx": 2.21
+    },
+    "130k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.08,
+      "cheapest_max_trx": 4.45
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum (receipt.energy_usage_total, receipt.energy_fee), getaccount (create_time)",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "sample_span_minutes_at_3s_blocks": 57,
+    "share_130285_paid_without_burn_pct": 80.6,
+    "share_130285_burned_all_pct": 15.5,
+    "recipients_age_lt_1d_pct_of_known": 23.0,
+    "recipients_age_ge_30d": 168,
+    "recipients_age_ge_30d_pct_of_known": 64.4,
+    "recipients_age_ge_365d_pct_of_known": 26.1,
+    "burn_trx_if_65000_rented_for_130285": 6.5285,
+    "total_trx_cheapest_65k_1h_plus_burn_rest": 7.8885,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "saving_trx_burn130285_vs_cheapest_130k_1h": 10.2785,
+    "saving_trx_burn130285_vs_median_130k_1h": 8.0285
+  }
+}

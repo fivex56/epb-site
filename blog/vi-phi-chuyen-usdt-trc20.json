@@ -1,0 +1,103 @@
+{
+  "about": "Phí chuyển USDT TRC20: đốt TRX hay thuê năng lượng, 22.12.2026",
+  "chain_checked_utc": "2026-12-22T09:20:28+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "getTransactionFee_sun_per_byte": 1000,
+    "getFreeNetLimit_bytes": 600
+  },
+  "usdt_sample": {
+    "blocks": [
+      89085408,
+      89085308,
+      89085208,
+      89085108,
+      89085008,
+      89084908
+    ],
+    "plain_successful_transfers": 694,
+    "energy_used_counts": {
+      "64285": 515,
+      "130285": 178,
+      "65123": 1
+    },
+    "share_64285_pct": 74.2,
+    "share_130285_pct": 25.6,
+    "bandwidth_bytes_counts": {
+      "345": 675,
+      "346": 6,
+      "347": 5,
+      "338": 2,
+      "378": 2,
+      "339": 2,
+      "412": 1,
+      "456": 1
+    },
+    "most_common_bytes": 345,
+    "paid_bandwidth_in_trx_share_pct": 37.0
+  },
+  "burn_trx": {
+    "64285_energy": 6.4285,
+    "130285_energy": 13.0285,
+    "bandwidth_most_common_bytes": 0.345
+  },
+  "board_scan": {
+    "generated_at": "2026-12-22T09:15:41.602545+00:00",
+    "platforms": 22,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 18,
+      "cheapest_trx": 1.43,
+      "cheapest_has_referral": true,
+      "median_trx": 2.67
+    },
+    "130k_1h_price": {
+      "quotes": 16,
+      "cheapest_trx": 2.88,
+      "cheapest_has_referral": true,
+      "median_trx": 5.1
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.6,
+      "cheapest_has_referral": true,
+      "median_trx": 4.54
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 5.2,
+      "cheapest_has_referral": true,
+      "median_trx": 9.09
+    }
+  },
+  "board_7d": {
+    "65k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 1.5,
+      "cheapest_min_trx": 1.04,
+      "cheapest_max_trx": 2.08
+    },
+    "130k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.08,
+      "cheapest_max_trx": 4.19
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "free_transfers_per_day_from_free_bandwidth": 1,
+    "sample_span_minutes_at_3s_blocks": 25,
+    "other_energy_transfers": 1,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "saving_trx_burn64285_vs_cheapest_65k_1h": 4.9985,
+    "saving_trx_burn64285_vs_median_65k_1h": 3.7585,
+    "saving_trx_burn130285_vs_cheapest_130k_1h": 10.1485,
+    "burn64285_vs_cheapest_65k_1h_ratio": 4.5,
+    "cheapest_65k_1d_over_cheapest_65k_1h": 1.82
+  }
+}

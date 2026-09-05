@@ -1,0 +1,124 @@
+{
+  "about": "Перевод USDT на пустой кошелёк: 130 285 энергии, 25.12.2026",
+  "chain_checked_utc": "2026-12-25T09:21:18+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100
+  },
+  "usdt_sample": {
+    "blocks": [
+      89171797,
+      89171737,
+      89171677,
+      89171617,
+      89171557,
+      89171497,
+      89171437,
+      89171377,
+      89171317,
+      89171257,
+      89171197,
+      89171137,
+      89171077,
+      89171017,
+      89170957,
+      89170897,
+      89170837,
+      89170777,
+      89170717,
+      89170657
+    ],
+    "block_step": 60,
+    "plain_successful_transfers": 2135,
+    "energy_used_counts": {
+      "64285": 1726,
+      "130285": 406,
+      "65123": 2,
+      "89325": 1
+    },
+    "share_64285_pct": 80.8,
+    "share_130285_pct": 19.0,
+    "how_paid_64285": {
+      "paid_0_burn": 1538,
+      "burned_all": 182,
+      "burned_le_1500": 1,
+      "other_partial": 5
+    },
+    "how_paid_130285": {
+      "burned_all": 71,
+      "paid_0_burn": 323,
+      "other_partial": 4,
+      "had_60_70k_burned_rest": 5,
+      "burned_le_1500": 3
+    },
+    "burned_trx_130285_partial_median": 6.525
+  },
+  "burn_trx": {
+    "64285_energy": 6.4285,
+    "130285_energy": 13.0285
+  },
+  "board_scan": {
+    "generated_at": "2026-12-25T09:16:03.327301+00:00",
+    "platforms": 22,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 16,
+      "cheapest_trx": 1.43,
+      "cheapest_has_referral": true,
+      "median_trx": 2.55
+    },
+    "130k_1h_price": {
+      "quotes": 14,
+      "cheapest_trx": 2.88,
+      "cheapest_has_referral": true,
+      "median_trx": 4.91
+    },
+    "65k_1d_price": {
+      "quotes": 9,
+      "cheapest_trx": 2.6,
+      "cheapest_has_referral": true,
+      "median_trx": 3.45
+    },
+    "130k_1d_price": {
+      "quotes": 9,
+      "cheapest_trx": 5.2,
+      "cheapest_has_referral": true,
+      "median_trx": 6.94
+    },
+    "ratio_130k_to_65k_1h_same_platform": {
+      "platforms": 14,
+      "median": 2.0,
+      "min": 1.756,
+      "max": 2.077
+    }
+  },
+  "board_7d": {
+    "65k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 1.5,
+      "cheapest_min_trx": 1.04,
+      "cheapest_max_trx": 2.21
+    },
+    "130k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.08,
+      "cheapest_max_trx": 4.45
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum (receipt.energy_usage_total, receipt.energy_fee)",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "sample_span_minutes_at_3s_blocks": 57,
+    "share_130285_paid_without_burn_pct": 79.6,
+    "share_130285_burned_all_pct": 17.5,
+    "share_64285_burned_all_pct": 10.5,
+    "burn_trx_if_65000_rented_for_130285": 6.5285,
+    "total_trx_cheapest_65k_1h_plus_burn_rest": 7.9585,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "saving_trx_burn130285_vs_cheapest_130k_1h": 10.1485,
+    "saving_trx_burn130285_vs_median_130k_1h": 8.1185
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "about": "TRON energy in Trust Wallet: what the Tronify integration does (en), 09.12.2026",
+  "checked_utc": "2026-12-09T09:21:42+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "source": "tron-rpc.publicnode.com /wallet/getchainparameters",
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285,
+    "trx_usdt_binance_spot": 0.2697,
+    "burn_usd_64285": 1.73,
+    "burn_usd_130285": 3.51,
+    "burn_minus_40pct_trx_64285": 3.86,
+    "burn_minus_40pct_trx_130285": 7.82
+  },
+  "board_scan": {
+    "generated_at": "2026-12-09T09:16:05.548666+00:00",
+    "platforms": 22,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 19,
+      "cheapest_trx": 1.3,
+      "median_trx": 2.6,
+      "quotes_below_burn": 19,
+      "quotes_at_or_below_60pct_of_burn": 15
+    },
+    "130k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 2.6,
+      "median_trx": 5.0,
+      "quotes_below_burn": 17,
+      "quotes_at_or_below_60pct_of_burn": 13
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.6,
+      "median_trx": 4.54,
+      "quotes_below_burn": 6,
+      "quotes_at_or_below_60pct_of_burn": 5
+    }
+  },
+  "tronify_on_board": {
+    "listed": true,
+    "board_link_is_referral": true
+  },
+  "board_7d": {
+    "cheapest_65k_1h": {
+      "scans": 672,
+      "median_trx": 1.5,
+      "min_trx": 1.04,
+      "max_trx": 2.15
+    }
+  },
+  "trust_wallet": {
+    "source": "https://trustwallet.com/blog/company/smarter-tron-transfers (Published Oct 31, 2025, Updated Aug 19, 2026 per the page; read 2026-12-09 09:21 UTC)",
+    "claims_quoted": [
+      "Save up to 40% on TRON transfers with Trust Wallet automatically using the best energy rates through Tronify for lower fees.",
+      "Trust Wallet is integrating Tronify, a TRON energy provider",
+      "automatically renting energy and bandwidth behind the scenes whenever it's more cost-efficient than using standard network fees",
+      "Auto-select the best payment asset (TRX or USDT) for energy rental",
+      "Show the total cost upfront before confirmation and again in your transaction receipt",
+      "Review the confirmation screen - you'll see your estimated fee and any savings powered by Tronify.",
+      "The app finds the cheapest energy option for every send.",
+      "Even if Tronify isn't active, your transaction still succeeds."
+    ],
+    "not_checked": "the price shown inside the app; what Trust Wallet pays Tronify; whether a margin is added; whether the in-app price matches tronify.io (needs the app)"
+  },
+  "sources": [
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive epb.db (server, read-only)",
+    "TRON full-node API getchainparameters",
+    "Binance TRXUSDT spot ticker",
+    "trustwallet.com blog page above"
+  ],
+  "computed": {
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285
+  }
+}

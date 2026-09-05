@@ -1,0 +1,125 @@
+{
+  "about": "USDT 빈 지갑 전송: 130,285 에너지와 테스트 송금, 29.12.2026",
+  "chain_checked_utc": "2026-12-29T09:42:25+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "head_block": 89287408,
+    "head_block_utc": "2026-12-29T09:42:21+00:00"
+  },
+  "trx_usdt_binance_spot": 0.2866,
+  "upbit": {
+    "checked_utc": "2026-12-29T09:49:44+00:00",
+    "KRW-TRX": 385.0,
+    "KRW-USDT": 1343.0,
+    "source": "https://api.upbit.com/v1/ticker?markets=KRW-TRX,KRW-USDT"
+  },
+  "burn_130285_trx": 13.0285,
+  "burn_64285_trx": 6.4285,
+  "usdt_sample": {
+    "blocks": [
+      89286808,
+      89286748,
+      89286688,
+      89286628,
+      89286568,
+      89286508,
+      89286448,
+      89286388,
+      89286328,
+      89286268,
+      89286208,
+      89286148
+    ],
+    "block_step": 60,
+    "blocks_age_minutes": "30-90 before head",
+    "plain_successful_transfers": 1225,
+    "energy_used_counts": {
+      "64285": 964,
+      "130285": 261
+    },
+    "share_130285_pct": 21.3
+  },
+  "transfers_130285": {
+    "count": 261,
+    "amount_median_usdt": 395.0,
+    "under_10_usdt": 13,
+    "under_1_usdt": 1,
+    "paid_without_burn": 193,
+    "burned_all": 58
+  },
+  "follow_up_within_30_min": {
+    "source": "TronGrid /v1/accounts/{addr}/transactions/trc20 (incoming USDT after the 130 285 transfer)",
+    "checked": 261,
+    "errors": 0,
+    "any_new_incoming_usdt": 27,
+    "same_sender_again": 13,
+    "same_sender_again_when_first_under_10_usdt": 1,
+    "first_amount_median_when_same_sender_again": 477.88,
+    "followup_to_first_amount_ratio_median": 1.1,
+    "energy_of_same_sender_followup": {
+      "64285": 10,
+      "130285": 3
+    }
+  },
+  "board_scan": {
+    "generated_at": "2026-12-29T09:16:33.820352+00:00",
+    "platforms": 22,
+    "platforms_with_referral": 11,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 16,
+      "cheapest_trx": 1.43,
+      "cheapest_has_referral": true,
+      "median_trx": 2.67
+    },
+    "130k_1h_price": {
+      "quotes": 14,
+      "cheapest_trx": 2.88,
+      "cheapest_has_referral": true,
+      "median_trx": 5.1
+    },
+    "130k_1d_price": {
+      "quotes": 9,
+      "cheapest_trx": 5.2,
+      "cheapest_has_referral": true,
+      "median_trx": 11.24
+    }
+  },
+  "board_7d": {
+    "130k_1h_price": {
+      "scans": 673,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.49,
+      "cheapest_max_trx": 4.45
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum, gettransactioninfobyid",
+    "TronGrid v1 trc20 transfers by account",
+    "https://api.binance.com/api/v3/ticker/price?symbol=TRXUSDT",
+    "Upbit public ticker KRW-TRX",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "burn_130285_krw": 5016,
+    "burn_64285_krw": 2475,
+    "rent_130k_1h_cheapest_krw": 1109,
+    "rent_130k_1h_median_krw": 1963,
+    "test_then_main_energy": 194570,
+    "test_then_main_burn_trx": 19.457,
+    "test_then_main_burn_krw": 7491,
+    "test_then_main_rent_cheapest_trx": 4.31,
+    "share_any_followup_pct": 10.3,
+    "share_same_sender_followup_pct": 5.0,
+    "share_under_10_usdt_pct": 5.0,
+    "burn_trx_if_65000_rented_for_130285": 6.5285,
+    "total_trx_cheapest_65k_1h_plus_burn_rest": 7.9585,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "krw_rounding": "KRW figures in the text are rounded to 10 won",
+    "sample_minutes_before_head_at_3s_blocks": [
+      30,
+      63
+    ]
+  }
+}

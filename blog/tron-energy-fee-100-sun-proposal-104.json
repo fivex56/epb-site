@@ -1,0 +1,175 @@
+{
+  "about": "TRON energy fee 100 sun: what proposal #104 changed, 14.12.2026",
+  "chain_checked_utc": "2026-12-14T09:21:23+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "getTransactionFee_sun_per_byte": 1000,
+    "getFreeNetLimit_bytes": 600,
+    "getTotalEnergyLimit": 180000000000,
+    "TotalEnergyWeight_staked_trx": 18604197747,
+    "energy_per_staked_trx_per_day": 9.68,
+    "energy_per_staked_trx_per_day_note": "TotalEnergyLimit / TotalEnergyWeight; energy recovers over 24 h",
+    "staked_trx_for_64285_per_day": 6644,
+    "staked_trx_for_130285_per_day": 13466
+  },
+  "proposal_104": {
+    "id": 104,
+    "parameter": "getEnergyFee (key 11)",
+    "new_value_sun": 100,
+    "previous_value_sun": 210,
+    "created": "2025-08-26 10:00 UTC",
+    "voting_ends": "2025-08-29 12:00 UTC",
+    "state": "APPROVED",
+    "approvals": 27,
+    "approvals_from_current_top27": 23,
+    "cut_pct": 52.4
+  },
+  "energy_fee_history_approved": [
+    {
+      "id": 4,
+      "state": "APPROVED",
+      "value_sun": 20,
+      "created": "2018-11-16 04:01 UTC",
+      "voting_ends": "2018-11-19 06:00 UTC",
+      "approvals": 27
+    },
+    {
+      "id": 9,
+      "state": "APPROVED",
+      "value_sun": 10,
+      "created": "2018-12-10 13:21 UTC",
+      "voting_ends": "2018-12-13 18:00 UTC",
+      "approvals": 22
+    },
+    {
+      "id": 47,
+      "state": "APPROVED",
+      "value_sun": 40,
+      "created": "2020-11-21 15:46 UTC",
+      "voting_ends": "2020-11-24 18:00 UTC",
+      "approvals": 20
+    },
+    {
+      "id": 51,
+      "state": "APPROVED",
+      "value_sun": 140,
+      "created": "2021-02-08 10:33 UTC",
+      "voting_ends": "2021-02-11 12:00 UTC",
+      "approvals": 21
+    },
+    {
+      "id": 71,
+      "state": "APPROVED",
+      "value_sun": 280,
+      "created": "2021-10-25 09:42 UTC",
+      "voting_ends": "2021-10-28 12:00 UTC",
+      "approvals": 19
+    },
+    {
+      "id": 79,
+      "state": "APPROVED",
+      "value_sun": 420,
+      "created": "2022-12-01 05:18 UTC",
+      "voting_ends": "2022-12-04 06:00 UTC",
+      "approvals": 22
+    },
+    {
+      "id": 95,
+      "state": "APPROVED",
+      "value_sun": 210,
+      "created": "2024-09-16 08:29 UTC",
+      "voting_ends": "2024-09-19 12:00 UTC",
+      "approvals": 23
+    },
+    {
+      "id": 104,
+      "state": "APPROVED",
+      "value_sun": 100,
+      "created": "2025-08-26 10:00 UTC",
+      "voting_ends": "2025-08-29 12:00 UTC",
+      "approvals": 27
+    }
+  ],
+  "energy_fee_proposals_rejected": [
+    {
+      "id": 5,
+      "state": "DISAPPROVED",
+      "value_sun": 1,
+      "created": "2018-11-22 14:01 UTC",
+      "voting_ends": "2018-11-25 18:00 UTC",
+      "approvals": 7
+    },
+    {
+      "id": 68,
+      "state": "DISAPPROVED",
+      "value_sun": 420,
+      "created": "2021-08-17 04:17 UTC",
+      "voting_ends": "2021-08-20 06:00 UTC",
+      "approvals": 12
+    },
+    {
+      "id": 99,
+      "state": "DISAPPROVED",
+      "value_sun": 21,
+      "created": "2024-12-03 02:34 UTC",
+      "voting_ends": "2024-12-06 06:00 UTC",
+      "approvals": 0
+    }
+  ],
+  "proposals_total": 108,
+  "energy_fee_proposals_after_104": [],
+  "trx_usdt_binance_spot": 0.2782,
+  "burn": {
+    "64285": {
+      "now_trx": 6.4285,
+      "before_104_trx": 13.49985,
+      "now_usd": 1.79,
+      "before_104_usd_at_today_price": 3.76
+    },
+    "130285": {
+      "now_trx": 13.0285,
+      "before_104_trx": 27.35985,
+      "now_usd": 3.62,
+      "before_104_usd_at_today_price": 7.61
+    }
+  },
+  "board_scan": {
+    "generated_at": "2026-12-14T09:16:17.226890+00:00",
+    "platforms": 22,
+    "with_referral_link": 11,
+    "note": "live quotes only: estimated and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 19,
+      "cheapest_trx": 1.43,
+      "median_trx": 2.73,
+      "below_burn_now": 19,
+      "below_burn_before_104": 19
+    },
+    "130k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 2.88,
+      "median_trx": 5.2,
+      "below_burn_now": 17,
+      "below_burn_before_104": 17
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.6,
+      "median_trx": 4.54,
+      "below_burn_now": 6,
+      "below_burn_before_104": 9
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, listproposals, listwitnesses, getaccountresource",
+    "Binance spot ticker TRXUSDT",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "before_over_now_ratio": 2.1,
+    "total_energy_limit_last_set_by_proposal": 97,
+    "bandwidth_fee_last_set_by_proposal": 67,
+    "all_65k_1h_quotes_below_burn_64285": true,
+    "all_130k_1h_quotes_below_burn_130285": true
+  }
+}
