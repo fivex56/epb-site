@@ -1,0 +1,105 @@
+{
+  "about": "TRON energy staking vs renting, 21.12.2026",
+  "chain_checked_utc": "2026-12-21T09:22:17+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "getFreeNetLimit_bytes": 600,
+    "getTransactionFee_sun_per_byte": 1000,
+    "getUnfreezeDelayDays": 14,
+    "getTotalEnergyLimit": 180000000000,
+    "TotalEnergyLimit_from_account_resource": 180000000000,
+    "TotalEnergyWeight_staked_trx": 18583900089,
+    "energy_per_staked_trx_per_day": 9.69,
+    "energy_per_staked_trx_per_day_note": "TotalEnergyLimit / TotalEnergyWeight; used energy recovers over 24 h",
+    "staked_trx_for_64285_per_day": 6637,
+    "staked_trx_for_130285_per_day": 13451
+  },
+  "chain_14_12": {
+    "checked_utc": "2026-12-14T09:21:23+00:00",
+    "TotalEnergyWeight_staked_trx": 18604197747,
+    "energy_per_staked_trx_per_day": 9.68,
+    "staked_trx_for_64285_per_day": 6644
+  },
+  "trx_usdt_binance_spot": 0.2784,
+  "burn_64285_trx": 6.4285,
+  "burn_130285_trx": 13.0285,
+  "stake_vs_rent": {
+    "1": {
+      "transfers_per_day": 1,
+      "staked_trx_needed": 6637,
+      "staked_usd_at_spot": 1848,
+      "burn_per_year_trx": 2346.4,
+      "rent_1h_cheapest_per_year_trx": 521.9,
+      "rent_1h_median_per_year_trx": 974.5,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.7
+    },
+    "5": {
+      "transfers_per_day": 5,
+      "staked_trx_needed": 33185,
+      "staked_usd_at_spot": 9239,
+      "burn_per_year_trx": 11732.0,
+      "rent_1h_cheapest_per_year_trx": 2609.7,
+      "rent_1h_median_per_year_trx": 4872.8,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.7
+    },
+    "10": {
+      "transfers_per_day": 10,
+      "staked_trx_needed": 66370,
+      "staked_usd_at_spot": 18478,
+      "burn_per_year_trx": 23464.0,
+      "rent_1h_cheapest_per_year_trx": 5219.5,
+      "rent_1h_median_per_year_trx": 9745.5,
+      "rent_1h_cheapest_per_year_pct_of_stake": 7.9,
+      "rent_1h_median_per_year_pct_of_stake": 14.7
+    }
+  },
+  "board_scan": {
+    "generated_at": "2026-12-21T09:16:05.387509+00:00",
+    "platforms": 22,
+    "with_referral_link": 11,
+    "note": "live quotes only: estimated and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 18,
+      "cheapest_trx": 1.43,
+      "median_trx": 2.67,
+      "max_trx": 4.745
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.58,
+      "median_trx": 4.54,
+      "max_trx": 13.65,
+      "cheapest_per_day_trx": 2.575,
+      "median_per_day_trx": 4.538
+    },
+    "65k_3d_price": {
+      "quotes": 9,
+      "cheapest_trx": 5.85,
+      "median_trx": 8.38,
+      "max_trx": 29.25,
+      "cheapest_per_day_trx": 1.95,
+      "median_per_day_trx": 2.795
+    },
+    "65k_10d_price": {
+      "quotes": 4,
+      "cheapest_trx": 19.5,
+      "median_trx": 26.53,
+      "max_trx": 42.25,
+      "cheapest_per_day_trx": 1.95,
+      "median_per_day_trx": 2.653
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getaccountresource",
+    "Binance spot ticker TRXUSDT",
+    "https://energypriceboard.com/result.json",
+    "14.12 values: data of blog/tron-energy-fee-100-sun-proposal-104.json"
+  ],
+  "computed": {
+    "staked_change_since_14_12_trx": -20297658,
+    "all_65k_1h_quotes_below_burn": true,
+    "multi_day_per_day_note": "package price / days; delegated energy recovers over 24 h while the delegation lasts"
+  }
+}

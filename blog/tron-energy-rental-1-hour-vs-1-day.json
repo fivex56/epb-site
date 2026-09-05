@@ -1,0 +1,150 @@
+{
+  "about": "TRON energy rental: 1 hour vs 1 day, 23.12.2026",
+  "chain_checked_utc": "2026-12-23T09:21:27+00:00",
+  "getEnergyFee_sun": 100,
+  "burn_64285_trx": 6.43,
+  "burn_130285_trx": 13.03,
+  "board_scan": {
+    "generated_at": "2026-12-23T09:15:33.970690+00:00",
+    "platforms": 22,
+    "with_referral_link": 11,
+    "note": "live quotes only: estimated and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 17,
+      "cheapest_trx": 1.43,
+      "median_trx": 2.6
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 2.6,
+      "median_trx": 4.54
+    },
+    "130k_1h_price": {
+      "quotes": 15,
+      "cheapest_trx": 2.88,
+      "median_trx": 5.0
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_trx": 5.2,
+      "median_trx": 9.09
+    },
+    "65k_3d_price": {
+      "quotes": 9,
+      "cheapest_trx": 5.85,
+      "median_trx": 8.85
+    }
+  },
+  "one_hour_vs_one_day_now": {
+    "platforms_with_live_1h_and_1d_65k": 9,
+    "ratio_1d_over_1h_median": 1.37,
+    "ratio_min": 1.081,
+    "ratio_max": 3.0,
+    "extra_trx_median": 1.25,
+    "d1_below_2x_h1_count": 6,
+    "ratio_below_1_5_count": 5,
+    "ratio_at_least_2_count": 3,
+    "d1_below_burn_count": 5,
+    "pairs_130k": 9,
+    "ratio130_median": 1.37,
+    "d1_below_2x_h1_130k_count": 6,
+    "live_1d_quotes_below_2x_cheapest_1h": 1,
+    "live_1d_quotes_below_burn": 6,
+    "ratios_1d_over_1h_sorted": [
+      1.081,
+      1.125,
+      1.286,
+      1.315,
+      1.37,
+      1.521,
+      2.739,
+      2.857,
+      3.0
+    ]
+  },
+  "history_30d": {
+    "db": "server_backups/2026-12-23_1200/epb.db.gz",
+    "window_utc": [
+      "2026-11-23T08:45:00+00:00",
+      "2026-12-23T08:45:00+00:00"
+    ],
+    "scans": 2880,
+    "platforms_tracked": 9,
+    "pair_observations": 25902,
+    "ratio_median": 1.37,
+    "ratio_p25_p75": [
+      1.29,
+      2.74
+    ],
+    "d1_below_2x_h1_pct": 66.6,
+    "cheapest_1h_by_hour_utc_median": {
+      "0": 1.3,
+      "1": 1.3,
+      "2": 1.3,
+      "3": 1.3,
+      "4": 1.24,
+      "5": 1.24,
+      "6": 1.3,
+      "7": 1.3,
+      "8": 1.36,
+      "9": 1.36,
+      "10": 1.56,
+      "11": 1.56,
+      "12": 1.69,
+      "13": 1.69,
+      "14": 1.82,
+      "15": 1.82,
+      "16": 2.02,
+      "17": 2.02,
+      "18": 1.95,
+      "19": 1.95,
+      "20": 1.82,
+      "21": 1.82,
+      "22": 1.62,
+      "23": 1.62
+    },
+    "cheapest_1h_hour_low": 4,
+    "cheapest_1h_hour_low_value": 1.24,
+    "cheapest_1h_hour_high": 16,
+    "cheapest_1h_hour_high_value": 2.02,
+    "cheapest_1d_by_hour_min_max": [
+      2.6,
+      2.6
+    ],
+    "cheapest_1h_daily_spread_median_trx": 1.04,
+    "days_in_spread": 29,
+    "per_platform_median_ratio_sorted": [
+      1.08,
+      1.12,
+      1.29,
+      1.32,
+      1.37,
+      1.52,
+      2.74,
+      2.86,
+      3.0
+    ]
+  },
+  "energy_recovery_note": "Energy used by an account recovers linearly over 24 hours (TRON resource model), so 65k rented for a day covers about one 64,285 transfer, not one per hour.",
+  "sources": [
+    "https://energypriceboard.com/result.json",
+    "epb.db server backup 2026-12-23 12:00 MSK (points)",
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters"
+  ],
+  "computed": {
+    "two_cheapest_1h_trx": 2.86,
+    "cheapest_1h_low_hours_utc": [
+      4,
+      6
+    ],
+    "cheapest_1h_high_hours_utc": [
+      16,
+      18
+    ],
+    "ratios_2x_or_more_range": [
+      2.739,
+      3.0
+    ],
+    "two_transfers_energy": 128570
+  }
+}

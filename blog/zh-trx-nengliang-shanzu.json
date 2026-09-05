@@ -1,0 +1,248 @@
+{
+  "about": "TRX 能量闪租 (zh), 04.12.2026",
+  "chain_checked_utc": "2026-12-04T16:21:06+00:00",
+  "nodes_used": {
+    "https://api.trongrid.io": 277,
+    "https://tron-rpc.publicnode.com": 6
+  },
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "energy_per_staked_trx": 9.72,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285
+  },
+  "sample": {
+    "head_block": 88575602,
+    "blocks": [
+      88574172,
+      88575571
+    ],
+    "blocks_read": 1400,
+    "span_utc": [
+      "2026-12-04T15:09:33+00:00",
+      "2026-12-04T16:19:30+00:00"
+    ],
+    "cohort_blocks": [
+      88574172,
+      88574371
+    ],
+    "cohort_span_utc": [
+      "2026-12-04T15:09:33+00:00",
+      "2026-12-04T15:19:30+00:00"
+    ],
+    "watched_after_cohort_min": 60.0,
+    "cohort_energy_delegations": 16426,
+    "cohort_locked": 585,
+    "cohort_locked_pct": 3.6,
+    "locked_period_blocks_counts": {
+      "200": 415,
+      "1200": 66,
+      "28800": 55,
+      "100": 32,
+      "600": 6,
+      "86400": 3
+    },
+    "cohort_taken_back": {
+      "le_1min": {
+        "n": 5299,
+        "pct": 32.3
+      },
+      "1_10min": {
+        "n": 5444,
+        "pct": 33.1
+      },
+      "10_50min": {
+        "n": 3817,
+        "pct": 23.2
+      },
+      "gt_50min": {
+        "n": 986,
+        "pct": 6.0
+      },
+      "not_back_within_window": {
+        "n": 880,
+        "pct": 5.4
+      }
+    },
+    "cohort_back_stats": {
+      "n": 15546,
+      "median_s": 156.0,
+      "p25_s": 30.0,
+      "p75_s": 708.0
+    },
+    "matched_with_trx_payment": 3697,
+    "matched_share_pct": 22.5,
+    "note_matched": "TRX payment from the receiver 0-180 s before the delivery, 5-150 sun per energy, >= 0.3 TRX",
+    "matched_energy_median": 64986,
+    "matched_paid_trx_median": 4.63,
+    "matched_65k_n": 2539,
+    "matched_65k_paid_trx_median": 3.22,
+    "matched_130k_n": 970,
+    "matched_130k_paid_trx_median": 8.48,
+    "matched_paid_to_delegating_address_pct": 0.1,
+    "lag_s_median": 3.0,
+    "lag_s_p90": 6.0,
+    "lag_le_6s_pct": 91.7,
+    "lag_le_15s_pct": 95.2,
+    "matched_taken_back": {
+      "le_1min": {
+        "n": 1497,
+        "pct": 40.5
+      },
+      "1_10min": {
+        "n": 1044,
+        "pct": 28.2
+      },
+      "10_50min": {
+        "n": 854,
+        "pct": 23.1
+      },
+      "gt_50min": {
+        "n": 277,
+        "pct": 7.5
+      },
+      "not_back_within_window": {
+        "n": 25,
+        "pct": 0.7
+      }
+    },
+    "matched_back_stats": {
+      "n": 3672,
+      "median_s": 184.5,
+      "p25_s": 24.0,
+      "p75_s": 612.0
+    },
+    "matched_locked_pct": 12.0
+  },
+  "board_scan": {
+    "generated_at": "2026-12-04T16:30:59.089323+00:00",
+    "platforms": 22,
+    "65k_15m_price": {
+      "quotes": 5,
+      "min_trx": 2.27,
+      "median_trx": 2.5
+    },
+    "65k_1h_price": {
+      "quotes": 19,
+      "min_trx": 2.15,
+      "median_trx": 2.86
+    },
+    "130k_1h_price": {
+      "quotes": 19,
+      "min_trx": 4.2,
+      "median_trx": 5.72
+    },
+    "cheapest5_65k_1h": [
+      {
+        "name": "NETTS",
+        "id": "netts",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.15,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "TR Energy",
+        "id": "tr_energy",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.27,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "iTRX",
+        "id": "itrx",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.27,
+        "has_referral": true,
+        "estimated": false
+      },
+      {
+        "name": "tronfor.me",
+        "id": "tronfor",
+        "deal_model": "shop",
+        "65k_1h_trx": 2.32,
+        "has_referral": false,
+        "estimated": false
+      },
+      {
+        "name": "TronMax",
+        "id": "tronmax",
+        "deal_model": "orderbook",
+        "65k_1h_trx": 2.4,
+        "has_referral": true,
+        "estimated": false
+      }
+    ],
+    "with_15m_price": [
+      {
+        "name": "FeeSaver",
+        "65k_15m_trx": 2.61,
+        "estimated": true,
+        "has_referral": true
+      },
+      {
+        "name": "Tron Fee Energy Rental",
+        "65k_15m_trx": 2.5,
+        "estimated": false,
+        "has_referral": false
+      },
+      {
+        "name": "TR Energy",
+        "65k_15m_trx": 2.27,
+        "estimated": false,
+        "has_referral": true
+      },
+      {
+        "name": "TronMax",
+        "65k_15m_trx": 2.27,
+        "estimated": false,
+        "has_referral": true
+      },
+      {
+        "name": "TronSave",
+        "65k_15m_trx": 4.22,
+        "estimated": false,
+        "has_referral": false
+      }
+    ],
+    "65k_1h_price_not_estimated": {
+      "quotes": 19,
+      "min_trx": 2.15,
+      "median_trx": 2.86
+    },
+    "130k_1h_price_not_estimated": {
+      "quotes": 17,
+      "min_trx": 4.2,
+      "median_trx": 6.0
+    }
+  },
+  "sources": [
+    "TronGrid / publicnode: getchainparameters, getaccountresource, getnowblock, getblockbylimitnext",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "sample_minutes_at_3s_blocks": 70,
+    "cohort_minutes": 10,
+    "matched_back_within_10min_pct": 68.7,
+    "cohort_back_within_10min_pct": 65.4,
+    "matched_stayed_over_50min_or_not_back_pct": 8.2,
+    "matched_back_median_min": 3.1,
+    "most_common_lock_period_blocks": 200,
+    "most_common_lock_period_minutes": 10,
+    "burn_64285_divided_by_cheapest_65k_1h": 3.0,
+    "matched_65k_paid_median_as_pct_of_burn": 50,
+    "payment_address_differs_from_delegating_address_pct": 99.9,
+    "cheapest_65k_15m_not_estimated_trx": 2.27,
+    "cheapest_65k_15m_platforms": [
+      "TR Energy",
+      "TronMax"
+    ],
+    "referral_rows_in_table": [
+      "NETTS",
+      "TR Energy",
+      "iTRX",
+      "TronMax"
+    ]
+  }
+}
