@@ -1,0 +1,1547 @@
+{
+  "about": "TRON energy market, November 2026 (en), 07.12.2026",
+  "db_backup": "server_backups/2026-12-07_1200/epb.db.gz",
+  "db_last_scan_utc": "2026-12-07T08:45:00+00:00",
+  "board_history": {
+    "65k_1h_price": {
+      "nov": {
+        "key": "65k_1h_price",
+        "scans_total": 2842,
+        "scans_with_quotes": 2842,
+        "platforms_quoting_any_scan": 20,
+        "platforms_per_scan_median": 19.0,
+        "cheapest_quote": {
+          "median": 1.495,
+          "min": 1.04,
+          "max": 2.21,
+          "min_at": "2026-11-01T06:00:00+00:00"
+        },
+        "median_quote": {
+          "median": 2.74,
+          "min": 2.55,
+          "max": 3.0
+        },
+        "cheapest_holders": [
+          {
+            "slug": "netts",
+            "name": "NETTS",
+            "scans": 1807,
+            "pct": 63.6
+          },
+          {
+            "slug": "catfee",
+            "name": "CatFee",
+            "scans": 1385,
+            "pct": 48.7
+          },
+          {
+            "slug": "tronfor",
+            "name": "tronfor.me",
+            "scans": 21,
+            "pct": 0.7
+          }
+        ],
+        "daily": {
+          "2026-11-01": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-02": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.86,
+            "scans": 96
+          },
+          "2026-11-03": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.75,
+            "scans": 96
+          },
+          "2026-11-04": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.75,
+            "scans": 96
+          },
+          "2026-11-05": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.75,
+            "scans": 96
+          },
+          "2026-11-06": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.75,
+            "scans": 96
+          },
+          "2026-11-07": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-08": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-09": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-10": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.75,
+            "scans": 96
+          },
+          "2026-11-11": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.75,
+            "scans": 84
+          },
+          "2026-11-12": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.82,
+            "median_median": 2.74,
+            "scans": 70
+          },
+          "2026-11-13": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-14": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-15": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.665,
+            "scans": 96
+          },
+          "2026-11-16": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-17": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-18": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-19": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-20": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-21": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.333,
+            "median_median": 2.712,
+            "scans": 96
+          },
+          "2026-11-22": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.365,
+            "median_median": 2.697,
+            "scans": 96
+          },
+          "2026-11-23": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-24": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-25": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-26": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.74,
+            "scans": 96
+          },
+          "2026-11-27": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-11-28": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 96
+          },
+          "2026-11-29": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 96
+          },
+          "2026-11-30": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.73,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 1.3,
+          "1": 1.3,
+          "2": 1.3,
+          "3": 1.3,
+          "4": 1.3,
+          "5": 1.3,
+          "6": 1.04,
+          "7": 1.04,
+          "8": 1.17,
+          "9": 1.17,
+          "10": 1.3,
+          "11": 1.3,
+          "12": 1.56,
+          "13": 1.56,
+          "14": 1.82,
+          "15": 1.82,
+          "16": 1.82,
+          "17": 1.82,
+          "18": 1.82,
+          "19": 1.82,
+          "20": 1.82,
+          "21": 1.82,
+          "22": 1.625,
+          "23": 1.625
+        }
+      },
+      "oct": {
+        "key": "65k_1h_price",
+        "scans_total": 2313,
+        "scans_with_quotes": 2313,
+        "platforms_quoting_any_scan": 20,
+        "platforms_per_scan_median": 19,
+        "cheapest_quote": {
+          "median": 1.3,
+          "min": 1.04,
+          "max": 2.275,
+          "min_at": "2026-10-13T06:15:00+00:00"
+        },
+        "median_quote": {
+          "median": 2.73,
+          "min": 2.55,
+          "max": 3.577
+        },
+        "cheapest_holders": [
+          {
+            "slug": "catfee",
+            "name": "CatFee",
+            "scans": 1618,
+            "pct": 70.0
+          },
+          {
+            "slug": "netts",
+            "name": "NETTS",
+            "scans": 1112,
+            "pct": 48.1
+          },
+          {
+            "slug": "tronfor",
+            "name": "tronfor.me",
+            "scans": 130,
+            "pct": 5.6
+          },
+          {
+            "slug": "itrx",
+            "name": "iTRX",
+            "scans": 2,
+            "pct": 0.1
+          }
+        ],
+        "daily": {
+          "2026-10-01": {
+            "min_of_day": 1.3,
+            "median_cheapest": 1.56,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-02": {
+            "min_of_day": 1.3,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-03": {
+            "min_of_day": 1.3,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 96
+          },
+          "2026-10-04": {
+            "min_of_day": 1.3,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 96
+          },
+          "2026-10-05": {
+            "min_of_day": 1.105,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 91
+          },
+          "2026-10-07": {
+            "min_of_day": 1.82,
+            "median_cheapest": 1.82,
+            "median_median": 2.6,
+            "scans": 1
+          },
+          "2026-10-12": {
+            "min_of_day": 1.17,
+            "median_cheapest": 1.95,
+            "median_median": 2.76,
+            "scans": 65
+          },
+          "2026-10-13": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.73,
+            "scans": 95
+          },
+          "2026-10-14": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.755,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-15": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-16": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-17": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 96
+          },
+          "2026-10-18": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.6,
+            "scans": 84
+          },
+          "2026-10-19": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.82,
+            "median_median": 2.73,
+            "scans": 65
+          },
+          "2026-10-20": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.696,
+            "scans": 96
+          },
+          "2026-10-21": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.73,
+            "scans": 88
+          },
+          "2026-10-22": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-23": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-24": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-25": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.795,
+            "scans": 96
+          },
+          "2026-10-26": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.34,
+            "median_median": 2.795,
+            "scans": 96
+          },
+          "2026-10-27": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.495,
+            "median_median": 2.795,
+            "scans": 96
+          },
+          "2026-10-28": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.43,
+            "median_median": 2.73,
+            "scans": 96
+          },
+          "2026-10-29": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.56,
+            "median_median": 2.795,
+            "scans": 96
+          },
+          "2026-10-30": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.52,
+            "median_median": 2.818,
+            "scans": 96
+          },
+          "2026-10-31": {
+            "min_of_day": 1.04,
+            "median_cheapest": 1.3,
+            "median_median": 2.73,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 1.3,
+          "1": 1.3,
+          "2": 1.3,
+          "3": 1.3,
+          "4": 1.3,
+          "5": 1.3,
+          "6": 1.04,
+          "7": 1.04,
+          "8": 1.17,
+          "9": 1.17,
+          "10": 1.3,
+          "11": 1.3,
+          "12": 1.56,
+          "13": 1.56,
+          "14": 1.82,
+          "15": 1.82,
+          "16": 1.82,
+          "17": 1.82,
+          "18": 1.82,
+          "19": 1.82,
+          "20": 1.82,
+          "21": 1.82,
+          "22": 1.82,
+          "23": 1.82
+        }
+      }
+    },
+    "130k_1h_price": {
+      "nov": {
+        "key": "130k_1h_price",
+        "scans_total": 2842,
+        "scans_with_quotes": 2842,
+        "platforms_quoting_any_scan": 20,
+        "platforms_per_scan_median": 19.0,
+        "cheapest_quote": {
+          "median": 3.013,
+          "min": 2.08,
+          "max": 4.33,
+          "min_at": "2026-11-01T06:00:00+00:00"
+        },
+        "median_quote": {
+          "median": 5.48,
+          "min": 5.1,
+          "max": 6.0
+        },
+        "cheapest_holders": [
+          {
+            "slug": "catfee",
+            "name": "CatFee",
+            "scans": 1385,
+            "pct": 48.7
+          },
+          {
+            "slug": "netts",
+            "name": "NETTS",
+            "scans": 1113,
+            "pct": 39.2
+          },
+          {
+            "slug": "tronfor",
+            "name": "tronfor.me",
+            "scans": 352,
+            "pct": 12.4
+          }
+        ],
+        "daily": {
+          "2026-11-01": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-02": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.72,
+            "scans": 96
+          },
+          "2026-11-03": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.5,
+            "scans": 96
+          },
+          "2026-11-04": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.99,
+            "median_median": 5.5,
+            "scans": 96
+          },
+          "2026-11-05": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.5,
+            "scans": 96
+          },
+          "2026-11-06": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.5,
+            "scans": 96
+          },
+          "2026-11-07": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-08": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-09": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.86,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-10": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.5,
+            "scans": 96
+          },
+          "2026-11-11": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.001,
+            "median_median": 5.5,
+            "scans": 84
+          },
+          "2026-11-12": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.64,
+            "median_median": 5.48,
+            "scans": 70
+          },
+          "2026-11-13": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-14": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-15": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.33,
+            "scans": 96
+          },
+          "2026-11-16": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-17": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-18": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-19": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-20": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.99,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-21": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.423,
+            "scans": 96
+          },
+          "2026-11-22": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.67,
+            "median_median": 5.395,
+            "scans": 96
+          },
+          "2026-11-23": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-24": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-25": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-26": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.48,
+            "scans": 96
+          },
+          "2026-11-27": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-11-28": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.2,
+            "scans": 96
+          },
+          "2026-11-29": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.2,
+            "scans": 96
+          },
+          "2026-11-30": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.46,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 2.6,
+          "1": 2.6,
+          "2": 2.6,
+          "3": 2.6,
+          "4": 2.6,
+          "5": 2.6,
+          "6": 2.08,
+          "7": 2.08,
+          "8": 2.34,
+          "9": 2.34,
+          "10": 2.6,
+          "11": 2.6,
+          "12": 3.12,
+          "13": 3.12,
+          "14": 3.64,
+          "15": 3.64,
+          "16": 3.64,
+          "17": 3.64,
+          "18": 3.64,
+          "19": 3.64,
+          "20": 3.64,
+          "21": 3.64,
+          "22": 3.275,
+          "23": 3.275
+        }
+      },
+      "oct": {
+        "key": "130k_1h_price",
+        "scans_total": 2313,
+        "scans_with_quotes": 2313,
+        "platforms_quoting_any_scan": 20,
+        "platforms_per_scan_median": 19,
+        "cheapest_quote": {
+          "median": 2.62,
+          "min": 2.08,
+          "max": 4.585,
+          "min_at": "2026-10-13T06:15:00+00:00"
+        },
+        "median_quote": {
+          "median": 5.46,
+          "min": 5.1,
+          "max": 7.31
+        },
+        "cheapest_holders": [
+          {
+            "slug": "catfee",
+            "name": "CatFee",
+            "scans": 1567,
+            "pct": 67.7
+          },
+          {
+            "slug": "netts",
+            "name": "NETTS",
+            "scans": 439,
+            "pct": 19.0
+          },
+          {
+            "slug": "tronfor",
+            "name": "tronfor.me",
+            "scans": 305,
+            "pct": 13.2
+          },
+          {
+            "slug": "itrx",
+            "name": "iTRX",
+            "scans": 2,
+            "pct": 0.1
+          }
+        ],
+        "daily": {
+          "2026-10-01": {
+            "min_of_day": 2.6,
+            "median_cheapest": 3.12,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-02": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-03": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.61,
+            "median_median": 5.2,
+            "scans": 96
+          },
+          "2026-10-04": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.62,
+            "median_median": 5.2,
+            "scans": 96
+          },
+          "2026-10-05": {
+            "min_of_day": 2.21,
+            "median_cheapest": 2.6,
+            "median_median": 5.2,
+            "scans": 91
+          },
+          "2026-10-07": {
+            "min_of_day": 3.64,
+            "median_cheapest": 3.64,
+            "median_median": 5.2,
+            "scans": 1
+          },
+          "2026-10-12": {
+            "min_of_day": 2.34,
+            "median_cheapest": 3.76,
+            "median_median": 5.52,
+            "scans": 65
+          },
+          "2026-10-13": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.46,
+            "scans": 95
+          },
+          "2026-10-14": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.537,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-15": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.86,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-16": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-17": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.2,
+            "scans": 96
+          },
+          "2026-10-18": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.2,
+            "scans": 84
+          },
+          "2026-10-19": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.64,
+            "median_median": 5.46,
+            "scans": 65
+          },
+          "2026-10-20": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.391,
+            "scans": 96
+          },
+          "2026-10-21": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.001,
+            "median_median": 5.46,
+            "scans": 88
+          },
+          "2026-10-22": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.001,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-23": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.87,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-24": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-25": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.6,
+            "median_median": 5.59,
+            "scans": 96
+          },
+          "2026-10-26": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.6,
+            "median_median": 5.59,
+            "scans": 96
+          },
+          "2026-10-27": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.001,
+            "median_median": 5.59,
+            "scans": 96
+          },
+          "2026-10-28": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.882,
+            "median_median": 5.46,
+            "scans": 96
+          },
+          "2026-10-29": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.12,
+            "median_median": 5.59,
+            "scans": 96
+          },
+          "2026-10-30": {
+            "min_of_day": 2.08,
+            "median_cheapest": 3.05,
+            "median_median": 5.636,
+            "scans": 96
+          },
+          "2026-10-31": {
+            "min_of_day": 2.08,
+            "median_cheapest": 2.62,
+            "median_median": 5.46,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 2.6,
+          "1": 2.6,
+          "2": 2.6,
+          "3": 2.6,
+          "4": 2.6,
+          "5": 2.6,
+          "6": 2.08,
+          "7": 2.08,
+          "8": 2.34,
+          "9": 2.34,
+          "10": 2.6,
+          "11": 2.6,
+          "12": 3.12,
+          "13": 3.12,
+          "14": 3.64,
+          "15": 3.64,
+          "16": 3.64,
+          "17": 3.64,
+          "18": 3.64,
+          "19": 3.64,
+          "20": 3.64,
+          "21": 3.64,
+          "22": 3.64,
+          "23": 3.64
+        }
+      }
+    },
+    "65k_1d_price": {
+      "nov": {
+        "key": "65k_1d_price",
+        "scans_total": 2842,
+        "scans_with_quotes": 2842,
+        "platforms_quoting_any_scan": 12,
+        "platforms_per_scan_median": 11.0,
+        "cheapest_quote": {
+          "median": 2.6,
+          "min": 2.557,
+          "max": 2.925,
+          "min_at": "2026-11-02T08:15:00+00:00"
+        },
+        "median_quote": {
+          "median": 3.78,
+          "min": 3.689,
+          "max": 5.622
+        },
+        "cheapest_holders": [
+          {
+            "slug": "tronmax",
+            "name": "TronMax",
+            "scans": 2803,
+            "pct": 98.6
+          },
+          {
+            "slug": "justlend_dao",
+            "name": "JustLend DAO — Energy Rental",
+            "scans": 38,
+            "pct": 1.3
+          },
+          {
+            "slug": "ergon",
+            "name": "Ergon",
+            "scans": 1,
+            "pct": 0.0
+          },
+          {
+            "slug": "tronenergize",
+            "name": "TronEnergize",
+            "scans": 1,
+            "pct": 0.0
+          }
+        ],
+        "daily": {
+          "2026-11-01": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.29,
+            "scans": 96
+          },
+          "2026-11-02": {
+            "min_of_day": 2.557,
+            "median_cheapest": 2.6,
+            "median_median": 4.29,
+            "scans": 96
+          },
+          "2026-11-03": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.272,
+            "scans": 96
+          },
+          "2026-11-04": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-05": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-06": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-07": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-08": {
+            "min_of_day": 2.594,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-09": {
+            "min_of_day": 2.594,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-10": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-11": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 84
+          },
+          "2026-11-12": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 70
+          },
+          "2026-11-13": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-14": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-15": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-16": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-17": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-18": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-19": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-20": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-21": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-22": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-23": {
+            "min_of_day": 2.561,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-24": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-25": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-26": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.78,
+            "scans": 96
+          },
+          "2026-11-27": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.538,
+            "scans": 96
+          },
+          "2026-11-28": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.538,
+            "scans": 96
+          },
+          "2026-11-29": {
+            "min_of_day": 2.579,
+            "median_cheapest": 2.6,
+            "median_median": 4.538,
+            "scans": 96
+          },
+          "2026-11-30": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.538,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 2.6,
+          "1": 2.6,
+          "2": 2.6,
+          "3": 2.6,
+          "4": 2.6,
+          "5": 2.6,
+          "6": 2.6,
+          "7": 2.6,
+          "8": 2.6,
+          "9": 2.6,
+          "10": 2.6,
+          "11": 2.6,
+          "12": 2.6,
+          "13": 2.6,
+          "14": 2.6,
+          "15": 2.6,
+          "16": 2.6,
+          "17": 2.6,
+          "18": 2.6,
+          "19": 2.6,
+          "20": 2.6,
+          "21": 2.6,
+          "22": 2.6,
+          "23": 2.6
+        }
+      },
+      "oct": {
+        "key": "65k_1d_price",
+        "scans_total": 2313,
+        "scans_with_quotes": 2313,
+        "platforms_quoting_any_scan": 11,
+        "platforms_per_scan_median": 10,
+        "cheapest_quote": {
+          "median": 2.6,
+          "min": 2.572,
+          "max": 4.29,
+          "min_at": "2026-10-25T11:15:00+00:00"
+        },
+        "median_quote": {
+          "median": 4.248,
+          "min": 3.871,
+          "max": 6.061
+        },
+        "cheapest_holders": [
+          {
+            "slug": "tronmax",
+            "name": "TronMax",
+            "scans": 2288,
+            "pct": 98.9
+          },
+          {
+            "slug": "justlend_dao",
+            "name": "JustLend DAO — Energy Rental",
+            "scans": 21,
+            "pct": 0.9
+          },
+          {
+            "slug": "tr_energy",
+            "name": "TR Energy",
+            "scans": 2,
+            "pct": 0.1
+          },
+          {
+            "slug": "brutus",
+            "name": "Brutus.finance",
+            "scans": 1,
+            "pct": 0.0
+          },
+          {
+            "slug": "tronenergize",
+            "name": "TronEnergize",
+            "scans": 1,
+            "pct": 0.0
+          }
+        ],
+        "daily": {
+          "2026-10-01": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.992,
+            "scans": 96
+          },
+          "2026-10-02": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.95,
+            "scans": 96
+          },
+          "2026-10-03": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.871,
+            "scans": 96
+          },
+          "2026-10-04": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.871,
+            "scans": 96
+          },
+          "2026-10-05": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.871,
+            "scans": 91
+          },
+          "2026-10-07": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.705,
+            "scans": 1
+          },
+          "2026-10-12": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.044,
+            "scans": 65
+          },
+          "2026-10-13": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.913,
+            "scans": 95
+          },
+          "2026-10-14": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.99,
+            "scans": 96
+          },
+          "2026-10-15": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.028,
+            "scans": 96
+          },
+          "2026-10-16": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.134,
+            "scans": 96
+          },
+          "2026-10-17": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.871,
+            "scans": 96
+          },
+          "2026-10-18": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.871,
+            "scans": 84
+          },
+          "2026-10-19": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.992,
+            "scans": 65
+          },
+          "2026-10-20": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 3.91,
+            "scans": 96
+          },
+          "2026-10-21": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.29,
+            "scans": 88
+          },
+          "2026-10-22": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.29,
+            "scans": 96
+          },
+          "2026-10-23": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-24": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-25": {
+            "min_of_day": 2.572,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-26": {
+            "min_of_day": 2.584,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-27": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-28": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-29": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-30": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.956,
+            "scans": 96
+          },
+          "2026-10-31": {
+            "min_of_day": 2.6,
+            "median_cheapest": 2.6,
+            "median_median": 4.29,
+            "scans": 96
+          }
+        },
+        "hourly_median_cheapest": {
+          "0": 2.6,
+          "1": 2.6,
+          "2": 2.6,
+          "3": 2.6,
+          "4": 2.6,
+          "5": 2.6,
+          "6": 2.6,
+          "7": 2.6,
+          "8": 2.6,
+          "9": 2.6,
+          "10": 2.6,
+          "11": 2.6,
+          "12": 2.6,
+          "13": 2.6,
+          "14": 2.6,
+          "15": 2.6,
+          "16": 2.6,
+          "17": 2.6,
+          "18": 2.6,
+          "19": 2.6,
+          "20": 2.6,
+          "21": 2.6,
+          "22": 2.6,
+          "23": 2.6
+        }
+      }
+    }
+  },
+  "chain_today": {
+    "checked_utc": "2026-12-07T09:21:21+00:00",
+    "nodes_used": {
+      "https://api.trongrid.io": 123
+    },
+    "getEnergyFee_sun": 100,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285,
+    "blocks": [
+      88652954,
+      88653553
+    ],
+    "blocks_read": 600,
+    "span_utc": [
+      "2026-12-07T08:49:45+00:00",
+      "2026-12-07T09:19:42+00:00"
+    ],
+    "energy_delegations": 45863,
+    "matched_with_trx_payment": 11291,
+    "paid_65k": {
+      "n": 7963,
+      "median": 4.63,
+      "p25": 2.0,
+      "p75": 5.25
+    }
+  },
+  "board_now": {
+    "generated_at": "2026-12-07T09:16:35.928975+00:00",
+    "platforms": 22,
+    "65k_1h_quotes": 19,
+    "65k_1h_min": 1.3,
+    "65k_1h_median": 2.6
+  },
+  "has_referral_now": {
+    "apitrx": false,
+    "brutus": false,
+    "catfee": false,
+    "energyfather": true,
+    "ergon": false,
+    "feee": true,
+    "feesaver": true,
+    "itrx": true,
+    "justlend_dao": false,
+    "mefree": false,
+    "netts": true,
+    "refee": true,
+    "renttron": false,
+    "tofee": false,
+    "tr_energy": true,
+    "tronenergize": false,
+    "tronex": true,
+    "tronfor": false,
+    "tronify": true,
+    "tronmax": true,
+    "tronsave": false,
+    "tronzap": true
+  },
+  "sources": [
+    "epb.db: points/metrics/services, server backup 2026-12-07 12:00 MSK",
+    "TronGrid / publicnode: getchainparameters, getaccountresource, getnowblock, getblockbylimitnext",
+    "https://energypriceboard.com/result.json"
+  ],
+  "computed": {
+    "nov_slots_15min": 2880,
+    "nov_coverage_pct": 98.7,
+    "oct_slots_15min": 2976,
+    "oct_coverage_pct": 77.7,
+    "hours_utc_lowest_cheapest_65k_1h": [
+      6,
+      7
+    ],
+    "hours_utc_highest_cheapest_65k_1h": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "evening_over_morning_cheapest": 1.75,
+    "days_touching_month_low": 30,
+    "daily_median_cheapest_range": [
+      1.3,
+      1.82
+    ],
+    "daily_median_median_range": [
+      2.6,
+      2.86
+    ],
+    "cheapest_65k_1h_median_sun": 23.0,
+    "cheapest_65k_1h_low_sun": 16.0,
+    "burn_64285_over_median_quote": 2.3,
+    "oct_minus_nov_65k_1d_median_quote": 0.47,
+    "named_with_referral": [
+      "netts",
+      "tronmax"
+    ]
+  }
+}

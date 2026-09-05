@@ -1,0 +1,149 @@
+{
+ "slug": "tron-energy-referral-programs",
+ "checked_utc": "2026-12-03 09:25-09:45",
+ "board": {
+  "generated_at": "2026-12-03T09:16:11.255002+00:00",
+  "platforms": 22,
+  "with_our_referral": 11,
+  "referral_names": [
+   "EnergyFather",
+   "FeeSaver",
+   "Feee.io",
+   "NETTS",
+   "TR Energy",
+   "TronMax",
+   "TronZap",
+   "Tronex Energy",
+   "Tronify",
+   "iTRX",
+   "re:Fee"
+  ],
+  "rows_with_65k_1h_price": 19,
+  "top5_65k_1h": [
+   {
+    "name": "CatFee",
+    "trx": 1.17,
+    "our_referral": false
+   },
+   {
+    "name": "NETTS",
+    "trx": 1.43,
+    "our_referral": true
+   },
+   {
+    "name": "tronfor.me",
+    "trx": 1.67,
+    "our_referral": false
+   },
+   {
+    "name": "JustLend DAO — Energy Rental",
+    "trx": 2.268255,
+    "our_referral": false
+   },
+   {
+    "name": "TR Energy",
+    "trx": 2.269826,
+    "our_referral": true
+   }
+  ],
+  "top5_with_referral": 2,
+  "median_65k_1h_trx": 2.6,
+  "ranking_rule": "sorted by 65k_1h_price only (build_site.py live.sort(key=lambda p: p['65k_1h_price']); epb_theme.js disclosure)"
+ },
+ "programs": {
+  "tronsave": {
+   "name": "TronSave",
+   "source": "https://docs.tronsave.io/guides/referral-program",
+   "rate_pct": 5,
+   "rate_kind": "flat",
+   "quotes": [
+    "Earn a 5% TRX commission on every Buy order placed by users you refer to TronSave",
+    "Rewards are distributed in TRX every Monday, with a minimum payout of 10 TRX",
+    "There is no cap on referrals or rewards"
+   ],
+   "payout": "TRX every Monday, minimum 10 TRX",
+   "levels": 1,
+   "extra": {
+    "source": "https://docs.tronsave.io/guides/partner-bot-agency",
+    "quote": "earning you up to 5% commission on each transaction"
+   },
+   "board_65k_1h_trx": 4.37125,
+   "has_our_referral": false,
+   "max_cut_on_one_65k_1h_trx": 0.219
+  },
+  "feesaver": {
+   "name": "FeeSaver",
+   "source": "https://feesaver.com/en/referral-program",
+   "rate_pct": 8,
+   "rate_kind": "up to, total over three levels",
+   "quotes": [
+    "earn up to 8% from their purchases and the purchases of their referrals",
+    "Three-level referral structure",
+    "All rewards are credited automatically"
+   ],
+   "payout": "credited automatically (their wording)",
+   "levels": 3,
+   "board_65k_1h_trx": 2.73,
+   "has_our_referral": true,
+   "max_cut_on_one_65k_1h_trx": 0.218
+  },
+  "tronzap": {
+   "name": "TronZap",
+   "source": "https://tronzap.com/referral-program",
+   "rate_pct": 5,
+   "rate_kind": "up to, multi-level",
+   "quotes": [
+    "Earn up to 5% from every Energy rental your referrals make",
+    "Multi-level referral program"
+   ],
+   "payout": "not stated on the page",
+   "levels": 3,
+   "board_65k_1h_trx": 2.45,
+   "has_our_referral": true,
+   "max_cut_on_one_65k_1h_trx": 0.122
+  },
+  "energyfather": {
+   "name": "EnergyFather",
+   "source": "https://energyfather.com/affiliate-program",
+   "rate_pct": 2,
+   "rate_kind": "flat",
+   "quotes": [
+    "Receive 2% of every purchase made by users using your referral link",
+    "Each user who registers through your link is automatically linked to you",
+    "Withdraw your revenue without delays or waiting"
+   ],
+   "payout": "withdraw any time (their wording)",
+   "levels": 1,
+   "board_65k_1h_trx": 2.86,
+   "has_our_referral": true,
+   "max_cut_on_one_65k_1h_trx": 0.057
+  }
+ },
+ "partial": {
+  "tr_energy": {
+   "name": "TR.ENERGY",
+   "source": "https://tr.energy/en/",
+   "quote": "If your referral purchases any resource (Energy or Bandwidth), you receive a reward through the referral program",
+   "rate": "no percentage on the public page"
+  },
+  "netts": {
+   "name": "Netts",
+   "source": "https://doc.netts.io/api/v2/endpoints/subusergen.md",
+   "quote": "API response of POST /apiv2/subusergen includes referral_code and referrer_user_id",
+   "rate": "no percentage found on netts.io or doc.netts.io"
+  }
+ },
+ "terms_not_public": {
+  "login_or_app": [
+   "Feee.io",
+   "iTRX",
+   "Tronify",
+   "TronMax"
+  ],
+  "telegram_bot": [
+   "re:Fee",
+   "Tronex Energy"
+  ]
+ },
+ "tronenergy_market_note": "api.tronenergy.market/info referral.reward=0.025 (not on the board, not used in text)"
+}

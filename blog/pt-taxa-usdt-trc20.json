@@ -1,0 +1,108 @@
+{
+  "about": "Taxa USDT TRC20: queimar TRX ou alugar energia, 08.12.2026",
+  "chain_checked_utc": "2026-12-08T09:20:33+00:00",
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "getTransactionFee_sun_per_byte": 1000,
+    "getFreeNetLimit_bytes": 600
+  },
+  "usdt_sample": {
+    "blocks": [
+      88682336,
+      88682236,
+      88682136,
+      88682036,
+      88681936,
+      88681836
+    ],
+    "plain_successful_transfers": 625,
+    "energy_used_counts": {
+      "64285": 478,
+      "130285": 146,
+      "89325": 1
+    },
+    "share_64285_pct": 76.5,
+    "share_130285_pct": 23.4,
+    "bandwidth_bytes_counts": {
+      "345": 579,
+      "346": 26,
+      "339": 5,
+      "350": 4,
+      "412": 3,
+      "347": 2,
+      "414": 2,
+      "378": 2,
+      "479": 1,
+      "338": 1
+    },
+    "most_common_bytes": 345,
+    "paid_bandwidth_in_trx_share_pct": 42.2
+  },
+  "burn_trx": {
+    "64285_energy": 6.4285,
+    "130285_energy": 13.0285,
+    "bandwidth_most_common_bytes": 0.345
+  },
+  "board_scan": {
+    "generated_at": "2026-12-08T09:16:51.683754+00:00",
+    "platforms": 22,
+    "note": "live quotes only: estimated (filled) and stale values excluded",
+    "65k_1h_price": {
+      "quotes": 19,
+      "cheapest_name": "NETTS",
+      "cheapest_trx": 1.43,
+      "cheapest_has_referral": true,
+      "median_trx": 2.73
+    },
+    "130k_1h_price": {
+      "quotes": 17,
+      "cheapest_name": "NETTS",
+      "cheapest_trx": 2.88,
+      "cheapest_has_referral": true,
+      "median_trx": 5.2
+    },
+    "65k_1d_price": {
+      "quotes": 10,
+      "cheapest_name": "TronMax",
+      "cheapest_trx": 2.6,
+      "cheapest_has_referral": true,
+      "median_trx": 4.54
+    },
+    "130k_1d_price": {
+      "quotes": 10,
+      "cheapest_name": "TronMax",
+      "cheapest_trx": 5.2,
+      "cheapest_has_referral": true,
+      "median_trx": 9.09
+    }
+  },
+  "board_7d": {
+    "65k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 1.5,
+      "cheapest_min_trx": 1.04,
+      "cheapest_max_trx": 2.15
+    },
+    "130k_1h_price": {
+      "scans": 672,
+      "cheapest_median_trx": 3.01,
+      "cheapest_min_trx": 2.08,
+      "cheapest_max_trx": 4.2
+    }
+  },
+  "sources": [
+    "TRON full-node HTTP API via tron-rpc.publicnode.com: getchainparameters, getnowblock, gettransactioninfobyblocknum",
+    "https://energypriceboard.com/result.json",
+    "Energy Price Board scan archive (epb.db, minimum per scan, scans with 5+ quotes)"
+  ],
+  "computed": {
+    "free_transfers_per_day_from_free_bandwidth": 1,
+    "sample_span_minutes_at_3s_blocks": 25,
+    "other_energy_transfers": 1,
+    "shortfall_trx_if_130000_rented_for_130285": 0.0285,
+    "saving_trx_burn64285_vs_cheapest_65k_1h": 4.9985,
+    "saving_trx_burn64285_vs_median_65k_1h": 3.6985,
+    "saving_trx_burn130285_vs_cheapest_130k_1h": 10.1485,
+    "burn64285_vs_cheapest_65k_1h_ratio": 4.5
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "about": "Comisión USDT TRC20 en Binance y Trust Wallet (es), 06.12.2026",
+  "checked_utc": "2026-12-06T09:20:59+00:00",
+  "binance": {
+    "source": "https://www.binance.com/bapi/capital/v1/public/capital/getNetworkCoinAll (data of binance.com/en/fee/cryptoFee)",
+    "usdt_trc20_withdraw_fee_usdt": 2.0,
+    "usdt_trc20_withdraw_min_usdt": 5.0,
+    "withdraw_enabled": true,
+    "deposit_enabled": true,
+    "other_networks_fee_usdt": {
+      "BSC": 0.01,
+      "NEAR": 0.2,
+      "AVAXC": 0.04,
+      "APT": 0.1,
+      "ARBITRUM": 0.3,
+      "STATEMINT": 0.1,
+      "CELO": 0.05,
+      "ETH": 0.6,
+      "KAIA": 0.02,
+      "OPTIMISM": 0.04,
+      "PLASMA": 0.012,
+      "MATIC": 0.03,
+      "SCROLL": 0.1,
+      "SOL": 0.7,
+      "XTZ": 0.1,
+      "TON": 0.3,
+      "TRX": 2.0,
+      "OPBNB": 0.015
+    }
+  },
+  "kucoin": {
+    "source": "https://api.kucoin.com/api/v3/currencies/USDT",
+    "chain": "TRC20",
+    "usdt_trc20_withdraw_fee_usdt": 1.99,
+    "withdraw_min_usdt": 4.0,
+    "withdraw_enabled": true
+  },
+  "htx": {
+    "source": "https://api.huobi.pro/v2/reference/currencies?currency=usdt",
+    "chain": "trc20usdt",
+    "fee_type": "fixed",
+    "usdt_trc20_withdraw_fee_usdt": 1.2,
+    "withdraw_min_usdt": 1.0,
+    "withdraw_enabled": true
+  },
+  "bitget": {
+    "source": "https://api.bitget.com/api/v2/spot/public/coins?coin=USDT",
+    "chain": "TRC20",
+    "usdt_trc20_withdraw_fee_usdt": 1.5,
+    "withdraw_min_usdt": 5.0,
+    "withdraw_enabled": true
+  },
+  "trx_usdt_binance_spot": 0.2588,
+  "chain": {
+    "getEnergyFee_sun": 100,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285,
+    "burn_usd_64285": 1.66,
+    "burn_usd_130285": 3.37
+  },
+  "board": {
+    "generated_at": "2026-12-06T09:16:05.284054+00:00",
+    "source": "https://energypriceboard.com/result.json",
+    "65k_1h_price": {
+      "n": 19,
+      "min_trx": 1.17,
+      "median_trx": 2.6,
+      "min_usd": 0.3,
+      "median_usd": 0.67
+    },
+    "130k_1h_price": {
+      "n": 17,
+      "min_trx": 2.34,
+      "median_trx": 5.0,
+      "min_usd": 0.61,
+      "median_usd": 1.29
+    }
+  },
+  "tronify_on_board": {
+    "present": true,
+    "has_referral": true,
+    "name": "Tronify"
+  },
+  "compare": {
+    "binance_fee_in_trx": 7.73,
+    "rent65_min_vs_binance_ratio": 6.7
+  },
+  "trust_wallet": {
+    "source": "https://trustwallet.com/blog/company/smarter-tron-transfers (Published Oct 31, 2025, Updated Aug 19, 2026 per the page; read 2026-12-06 ~09:20 UTC)",
+    "claims_quoted": [
+      "Trust Wallet is integrating Tronify, a TRON energy provider",
+      "automatically renting energy and bandwidth behind the scenes whenever it's more cost-efficient than using standard network fees",
+      "Auto-select the best payment asset (TRX or USDT) for energy rental",
+      "Show the total cost upfront before confirmation and again in your transaction receipt",
+      "Save up to 40% on TRON transfers",
+      "Even if Tronify isn't active, your transaction still succeeds"
+    ],
+    "not_checked": "the price Trust Wallet pays Tronify or shows the user; whether Trust Wallet adds its own margin (needs the app)"
+  }
+}
