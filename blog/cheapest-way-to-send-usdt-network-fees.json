@@ -1,0 +1,282 @@
+{
+  "about": "Cheapest way to send USDT: TRON vs other networks (en), 02.12.2026",
+  "checked_utc": "2026-12-02T09:33:20+00:00",
+  "prices_usdt_binance_spot": {
+    "TRX": 0.2928,
+    "ETH": 1672.91,
+    "BNB": 565.55,
+    "POL": 0.0749,
+    "SOL": 72.61
+  },
+  "evm": {
+    "Ethereum": {
+      "rpc": "https://ethereum-rpc.publicnode.com",
+      "usdt_contract": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "fee_coin": "ETH",
+      "blocks_from": 26541557,
+      "blocks_to": 26541560,
+      "n_transfers": 216,
+      "median_fee_usd": 0.0167,
+      "p10_fee_usd": 0.0032,
+      "p90_fee_usd": 0.1629,
+      "median_gas_used": 46109
+    },
+    "BNB Smart Chain": {
+      "rpc": "https://bsc-rpc.publicnode.com",
+      "usdt_contract": "0x55d398326f99059ff775485246999027b3197955",
+      "fee_coin": "BNB",
+      "blocks_from": 136974748,
+      "blocks_to": 136974763,
+      "n_transfers": 152,
+      "median_fee_usd": 0.0015,
+      "p10_fee_usd": 0.0008,
+      "p90_fee_usd": 0.0029,
+      "median_gas_used": 34515
+    },
+    "Polygon": {
+      "rpc": "https://polygon-bor-rpc.publicnode.com",
+      "usdt_contract": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+      "fee_coin": "POL",
+      "blocks_from": 98332347,
+      "blocks_to": 98332366,
+      "n_transfers": 107,
+      "median_fee_usd": 0.0015,
+      "p10_fee_usd": 0.0012,
+      "p90_fee_usd": 0.002,
+      "median_gas_used": 71972
+    },
+    "Arbitrum One": {
+      "rpc": "https://arbitrum-one-rpc.publicnode.com",
+      "usdt_contract": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+      "fee_coin": "ETH",
+      "blocks_from": 529413749,
+      "blocks_to": 529413928,
+      "n_transfers": 31,
+      "median_fee_usd": 0.0019,
+      "p10_fee_usd": 0.0015,
+      "p90_fee_usd": 0.0986,
+      "median_gas_used": 44137
+    }
+  },
+  "solana": {
+    "rpc": "https://solana-rpc.publicnode.com",
+    "usdt_mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "slots_from": 476519982,
+    "slots_to": 476520061,
+    "blocks_read": 80,
+    "usdt_only_tx": 57,
+    "n_plain_transfers": 8,
+    "median_fee_lamports": 10000,
+    "max_fee_lamports": 10000,
+    "median_fee_usd": 0.00073,
+    "token_account_rent_lamports": 1488440,
+    "token_account_rent_sol": 0.00148844,
+    "token_account_rent_usd": 0.108
+  },
+  "tron": {
+    "getEnergyFee_sun": 100,
+    "burn_trx_64285": 6.4285,
+    "burn_trx_130285": 13.0285,
+    "burn_usd_64285": 1.88,
+    "burn_usd_130285": 3.81
+  },
+  "board": {
+    "generated_at": "2026-12-02T09:31:08.332804+00:00",
+    "65k_1h_price": {
+      "n": 19,
+      "min_trx": 1.17,
+      "median_trx": 2.6,
+      "min_usd": 0.34,
+      "median_usd": 0.76
+    },
+    "130k_1h_price": {
+      "n": 17,
+      "min_trx": 2.34,
+      "median_trx": 5.0,
+      "min_usd": 0.69,
+      "median_usd": 1.46
+    }
+  },
+  "binance_withdraw": {
+    "source": "https://www.binance.com/bapi/capital/v1/public/capital/getNetworkCoinAll (data of binance.com/en/fee/cryptoFee)",
+    "USDT": {
+      "BSC": {
+        "name": "BNB Smart Chain (BEP20)",
+        "fee": 0.01,
+        "min": 3.0
+      },
+      "NEAR": {
+        "name": "NEAR Protocol",
+        "fee": 0.2,
+        "min": 3.0
+      },
+      "AVAXC": {
+        "name": "AVAX C-Chain",
+        "fee": 0.04,
+        "min": 3.0
+      },
+      "APT": {
+        "name": "Aptos",
+        "fee": 0.1,
+        "min": 3.0
+      },
+      "ARBITRUM": {
+        "name": "Arbitrum One",
+        "fee": 0.3,
+        "min": 3.0
+      },
+      "STATEMINT": {
+        "name": "Asset Hub Polkadot",
+        "fee": 0.1,
+        "min": 5.0
+      },
+      "CELO": {
+        "name": "CELO",
+        "fee": 0.05,
+        "min": 5.0
+      },
+      "ETH": {
+        "name": "Ethereum (ERC20)",
+        "fee": 0.6,
+        "min": 5.0
+      },
+      "KAIA": {
+        "name": "Kaia",
+        "fee": 0.02,
+        "min": 5.0
+      },
+      "OPTIMISM": {
+        "name": "Optimism",
+        "fee": 0.04,
+        "min": 3.0
+      },
+      "PLASMA": {
+        "name": "Plasma",
+        "fee": 0.012,
+        "min": 5.0
+      },
+      "MATIC": {
+        "name": "Polygon POS",
+        "fee": 0.03,
+        "min": 3.0
+      },
+      "SCROLL": {
+        "name": "Scroll",
+        "fee": 0.1,
+        "min": 5.0
+      },
+      "SOL": {
+        "name": "Solana",
+        "fee": 0.7,
+        "min": 5.0
+      },
+      "TON": {
+        "name": "The Open Network (TON)",
+        "fee": 0.3,
+        "min": 3.0
+      },
+      "TRX": {
+        "name": "Tron (TRC20)",
+        "fee": 2.0,
+        "min": 5.0
+      },
+      "OPBNB": {
+        "name": "opBNB",
+        "fee": 0.015,
+        "min": 5.0
+      }
+    },
+    "USDC": {
+      "BSC": {
+        "name": "BNB Smart Chain (BEP20)",
+        "fee": 0.0,
+        "min": 5.0
+      },
+      "ARC": {
+        "name": "ARC",
+        "fee": 0.02,
+        "min": 0.1
+      },
+      "AVAXC": {
+        "name": "AVAX C-Chain",
+        "fee": 0.056,
+        "min": 1.0
+      },
+      "ALGO": {
+        "name": "Algorand",
+        "fee": 1.0,
+        "min": 5.0
+      },
+      "APT": {
+        "name": "Aptos",
+        "fee": 0.04,
+        "min": 5.0
+      },
+      "ARBITRUM": {
+        "name": "Arbitrum One",
+        "fee": 0.5,
+        "min": 3.0
+      },
+      "STATEMINT": {
+        "name": "Asset Hub Polkadot",
+        "fee": 0.1,
+        "min": 5.0
+      },
+      "BASE": {
+        "name": "Base",
+        "fee": 0.2,
+        "min": 5.0
+      },
+      "CELO": {
+        "name": "CELO",
+        "fee": 0.05,
+        "min": 5.0
+      },
+      "ETH": {
+        "name": "Ethereum (ERC20)",
+        "fee": 1.0,
+        "min": 5.0
+      },
+      "NEAR": {
+        "name": "NEAR Protocol",
+        "fee": 0.2,
+        "min": 5.0
+      },
+      "MATIC": {
+        "name": "Polygon POS",
+        "fee": 0.12,
+        "min": 5.0
+      },
+      "RON": {
+        "name": "Ronin",
+        "fee": 0.17,
+        "min": 5.0
+      },
+      "SOL": {
+        "name": "Solana",
+        "fee": 0.3,
+        "min": 3.0
+      },
+      "STARKNET": {
+        "name": "Starknet",
+        "fee": 0.01,
+        "min": 5.0
+      },
+      "XLM": {
+        "name": "Stellar Network",
+        "fee": 1.0,
+        "min": 2.0
+      },
+      "SUI": {
+        "name": "Sui",
+        "fee": 0.1,
+        "min": 3.0
+      },
+      "ZKSYNCERA": {
+        "name": "zkSync Era",
+        "fee": 0.11,
+        "min": 5.0
+      }
+    }
+  }
+}
